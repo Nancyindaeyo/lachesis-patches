@@ -1,6 +1,64 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-16T20:35:00+08:00",
-  "patches": []
+  "updatedAt": "2026-12-16T15:46:32.174Z",
+  "patches": [
+    {
+      "id": "1.92.1",
+      "title": "V1.921 整合大包（A文风 + B机制正则全量）",
+      "summary": "一步到位全量升级（已含下方 A＋B 全部改动，选此包无需再打分包）：新增第 34 款「香气·精译文本」、精修 4 款文风＋20 款去文言虚词、升级 CoT/尝酒/句法净化与 5 条正则",
+      "targets": [
+        "1.92"
+      ],
+      "tag": "p-1.92.1",
+      "file": "patches/1.92.1.json",
+      "date": "2026-12-16",
+      "counts": {
+        "prompts": 38,
+        "regex": 5,
+        "scripts": 0
+      },
+      "hasScripts": false,
+      "digest": "85eca83c1846a860",
+      "sha256": "a3750467c4608e86bed6e1b939dda7b43f13bea5812944a481c413eaf3d885a5"
+    },
+    {
+      "id": "1.92.1-a-styles",
+      "title": "V1.921 · A包：文风扩充与全库去文言虚词",
+      "summary": "单独文风包（与大包互斥，按需单选）：新增「香气·精译文本」、精修西幻远旅/苦杏仁/金鱼灯/游光意识、20 款非古风文风＋自适配 CoT 无损去文言虚词、同步文风菜单与柜台（33→34）",
+      "targets": [
+        "1.92"
+      ],
+      "tag": "p-1.92.1",
+      "file": "patches/1.92.1-a-styles.json",
+      "date": "2026-12-16",
+      "counts": {
+        "prompts": 25,
+        "regex": 0,
+        "scripts": 0
+      },
+      "hasScripts": false,
+      "digest": "500f96cc4e134bb6",
+      "sha256": "6dc0ddfb1bbdff05f04c9b7862bf64c7c37e707d0e35373368c6ea87c6ae54b9"
+    },
+    {
+      "id": "1.92.1-b-core",
+      "title": "V1.921 · B包：CoT尝酒、叙事净化与正则精修",
+      "summary": "单独机制与正则包（与大包互斥，按需单选）：9 条 CoT/尝酒/三套起笔加固、句法净化瘦身补现代虚词锚定＋三套分线双镜、合并[1]并停用[3]清除尝酒、精修#14/#17与新增#18破折号防增殖",
+      "targets": [
+        "1.92"
+      ],
+      "tag": "p-1.92.1",
+      "file": "patches/1.92.1-b-core.json",
+      "date": "2026-12-16",
+      "counts": {
+        "prompts": 13,
+        "regex": 5,
+        "scripts": 0
+      },
+      "hasScripts": false,
+      "digest": "e618ab5c002cd19e",
+      "sha256": "af458c55d64b81b21e3964aa7b8aad55197f298be14fb5f204ade3d7feba187c"
+    }
+  ]
 }

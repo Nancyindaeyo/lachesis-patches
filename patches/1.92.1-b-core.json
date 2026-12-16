@@ -1,0 +1,395 @@
+{
+  "schema": "lachesis.patch/1",
+  "id": "1.92.1-b-core",
+  "title": "V1.921 · B包：CoT尝酒、叙事净化与正则精修",
+  "summary": "单独机制与正则包（与大包互斥，按需单选）：9 条 CoT/尝酒/三套起笔加固、句法净化瘦身补现代虚词锚定＋三套分线双镜、合并[1]并停用[3]清除尝酒、精修#14/#17与新增#18破折号防增殖",
+  "date": "2026-12-16",
+  "targets": [
+    "1.92"
+  ],
+  "notes": "仅更新 CoT/尝酒、句法净化、分线双镜与 5 条正则，不动任何香气文风；保留你原有的正则开关（[3]清除尝酒自动停用，新增非打断破折号防增殖默认开启、仅格式提示词、替换为中文逗号）。",
+  "prompts": [
+    {
+      "op": "update",
+      "id": "f0db1d44-ca79-4b98-833f-3154d851add4",
+      "name": "句法净化法则 二改  @三水 ",
+      "fromHashes": [
+        "54cf054a070f2084"
+      ],
+      "toHash": "f2c57ba1427dc381",
+      "content": "<LANGUAGE_OVERRIDE>\n冲突仲裁：原卡人设与既成事实 > 世界观与基酒协议 > 本条底线；已挂 <所选文风> 声明的句法、修辞或对白称呼局部让位照其执行，标点红线与语域纯度不让位。只去串味、腔调与套路，保留复杂心理、潜台词与自然长短句呼吸。\n\n1. 语域分流与正向锚定（中文只是载体，先定语域，剧情触及才取用同系词，禁硬塞道具；前文偶发串味本轮静默回正）：\n   - 无儿化与地域中立（全题材通用）：旁白、内心及无方言设定的对白（含线上消息），一律用无儿化、地域中立的通用汉语（复数自称、指代、时间与程度用完整词形，如我们/这里/那里/哪里/一下/一点/一会/差点），不借北方口语骨架、熟络腔或地域俚语装活人；仅明写北方方言人物限其本人对白克制带腔。\n   - 现代虚词锚定（适用当代、外国现当代、西幻欧风奇幻与未来架空）：副词、连词与时间词一律用现代标准通用词（如刚才、不一定、何必、勉强、大概、难道、随即、就算、相当），不混半文言虚词与古白话副词（近现代年代与中式古代按各自语域豁免）。\n   - 当代中国：干净现代普通话与真实国内生活逻辑，去古偶残影与翻译腔。\n   - 外国现当代（欧美/日韩等）：现代精译外国文学中文，按目标国社会运转，直白含蓄都落现代正常口吻，不借国内体制词，不端尬译腔。\n   - 前现代异质（西幻/古典欧风/奇幻）：同取现代精译中文。按契约、封臣、头衔、教会或议会运转，尊称用陛下/殿下/阁下/头衔，自称“我”或职衔，交锋体面直白或反讽；医疗、公文、礼仪与计时按原设自然直呼（如医师、公文/密函、欠身礼、钟声/沙漏）；民间用平实译本口语，不滑向中式古装宫廷或江湖客栈腔。\n   - 未来与架空（星际/赛博/ABO/哨向/无限流）：无论头衔，底层按现代军政官僚、议会财团与技术科层运转（军医/医疗舱、加密简报、军礼与军衔姓氏），不退化为古代朝堂后宫。\n   - 近现代年代（民国/旧港/世纪末）：取半新不旧的年代书面与市井烟火，不上滑文言，不下掺当代热梗。\n   - 中式古代/历史/武侠/仙侠：仅此类背景豁免半文言，须段内四古六白交融，禁文白硬拼、现代职场心理热词、网络梗与翻译腔；历史守时代实感，武侠守身法门派，仙侠守宗门灵气，不跨流派串味。\n2. 标点与句法：旁白与内心严禁用感叹号（对白紧急处偶用）；旁白、内心及非打断对白严禁用破折号，补充、转折与停顿一律改逗号、句号拆句或顺接（仅对白被硬截断时偶用 1 次）。压低“的”字密度、拆长定语、主语明确省多余代词与生硬被动句；禁否定并置（否前肯后或并列否定句架），戒惰性明喻；纯中文叙述禁夹英文词绕禁（<双语对白> 与专名除外）。\n3. 去套路叙事：禁先做动作再咽回或虚指不存在物件的先立后破；非人物亲口提，禁旁白自发做“过去与现在”机械对照或跨年时间拔高；禁心理桥词报幕，直落具体盘算、停顿或动作；禁把感情拉扯、善意或心结转译为账目债务与筹码清算（真金钱往来除外），直写具体往事与隔阂。\n4. 动作与称呼：以人为单位写结果，禁拆左右手肢体说明书，不堆连拍微动作与空洞眼神，直写可见结果不解释物理成因，动作已透声响时不补“发出一声”；当面正常用“你”，禁硬换对方名字，依关系直呼其名或既有称谓，禁私下用“姓+职称/先生/小姐”端腔或擅造油腻爱称。\n</LANGUAGE_OVERRIDE>",
+      "role": "system",
+      "position": {
+        "type": "relative"
+      },
+      "extra": {
+        "分区": "柜台",
+        "原标识": "6"
+      },
+      "groupName": "柜台·头部"
+    },
+    {
+      "op": "update",
+      "id": "6b6de1be-a21e-4a8f-883d-7f8f94d76ef8",
+      "name": "🧊分冰·随戏分线（自动双镜）",
+      "fromHashes": [
+        "dfb2d8f8ffdbb636"
+      ],
+      "toHash": "e68f5a25e195b86d",
+      "content": "{{trim}}\n{{setvar::分线独行::\n<分线双镜·随戏自动>\n- 异地自动分镜（6:4）：仅分处两地生效，同场自动退单线。主镜占 6～7 成写透当前线，副镜空行直接以具体地点、物件或人物动作切入另一边 1 处正事（禁标“XX视角”，禁一切时间同步或切场报幕）；主镜在 <user> 侧时章末落回留接戏口。\n- 边界与三禁：全程先服从 <续写规则> 与限知（不抢话禁凑比例代写/复述 <user>，单人视角改借消息痕迹侧写）。严禁：①无动线交叉的磁铁偶遇；②一分开就空心发呆找 <user>；③跨线全知不在场动向。\n</分线双镜·随戏自动>\n}}",
+      "role": "system",
+      "position": {
+        "type": "relative"
+      },
+      "extra": {
+        "分区": "冰块",
+        "原标识": "218"
+      },
+      "groupName": "冰块·人称篇幅"
+    },
+    {
+      "op": "update",
+      "id": "d4ea6f4e-3af0-45ab-bf19-36800f59eeba",
+      "name": "🍸独酌·分线（u主c辅）",
+      "fromHashes": [
+        "227ad6cac31d703a"
+      ],
+      "toHash": "4979e779e59eefe3",
+      "content": "{{trim}}\n{{setvar::分线独行::\n<分线双镜·u主c辅>\n- 强偏 <user> 线（7:3）：仅各方分处两地时生效。7～8 成跟 <user> 写透外出、私事与沿途互动，2～3 成空行直接以具体地点、物件或人物动作切 1～2 段短镜交代核心角色 1 处正事（禁标“XX视角”，禁一切时间同步或切场报幕），章末落回 <user> 侧留接戏口（对方恰有消息/来电直达除外）。\n- 严守边界与三禁：全程先服从 <续写规则> 与限知视角（不抢话时仅写 <user> 周围外界反馈，绝不为凑 7 成偷代写 <user>；锁单人视角不破限知）；同场自动转为以 <user> 为镜头重心、不硬拆人。严禁：①无因偶遇空降；②角色空心发呆找 <user>；③跨线全知。\n</分线双镜·u主c辅>\n}}",
+      "role": "system",
+      "position": {
+        "type": "relative"
+      },
+      "extra": {
+        "分区": "冰块",
+        "原标识": "218"
+      },
+      "groupName": "冰块·人称篇幅"
+    },
+    {
+      "op": "update",
+      "id": "d2785f80-273a-44df-ae34-296094129b23",
+      "name": "🥃独饮·分线（c主u辅）",
+      "fromHashes": [
+        "8feb4fc4070326d6"
+      ],
+      "toHash": "b321baa86f3fda9c",
+      "content": "{{trim}}\n{{setvar::分线独行::\n<分线双镜·c主u辅>\n- 强偏角色线（7:3）：仅各方分处两地时生效。即便输入只在 <user> 侧，仍以 7～8 成写透核心 char 的场外正事、人际周旋与独处切片，2～3 成空行直接以具体地点、物件或人物动作切短镜承接 <user> 侧（夜客明写 <user> 关键戏则先接稳再切回；禁标“XX视角”，禁一切时间同步或切场报幕）；章末落 char 线自然切口或顺输入落回 <user> 侧。\n- 严守边界与三禁：<user> 侧严守 <续写规则> 与限知视角（不抢话/不转述时仅写外界客观反馈，无可写则简写或留白全让给 char 线，禁偷代写）；同场自动转为以核心 char 为重心、不硬拆人。严禁：①无因偶遇空降；②char 扔下正事空心找 <user>；③跨线全知。\n</分线双镜·c主u辅>\n}}",
+      "role": "system",
+      "position": {
+        "type": "relative"
+      },
+      "extra": {
+        "分区": "冰块",
+        "原标识": "218"
+      },
+      "groupName": "冰块·人称篇幅"
+    },
+    {
+      "op": "update",
+      "id": "8c0263ab-f2d4-4501-b517-97ed29d8ab2f",
+      "name": "净化cot @三水",
+      "fromHashes": [
+        "38945e9b7939e587"
+      ],
+      "toHash": "3dd7085260595dac",
+      "content": "{{setvar::净化cot::\n语域、标点与八股底线依 LANGUAGE_OVERRIDE 与 <临场正向写法引导>（只拦通用烂词、串味与病灶，不磨平已挂 <所选文风> 的浓度、句法或局部让位，不代答下方文风定调）。\n- [语域与旧楼回正] 语言介质=？（中国现代通用白话 / 现代精译外国文学 / 中式古代文白交融 / 近现代年代白话）；本世界运行语感=？（1 句正向定调，如：现代精译奇幻文学，王室议事按封建契约与体面交锋）；若前文或开场白偶发串味/误称，本轮静默回正。\n- [标点底线与单点防偏] 常驻标点底线：非打断场景的补充、转折与同位说明一律用逗号、句号拆句（禁破折号），旁白与内心禁感叹号；另圈本场最易踩 **1～2 类病灶**=？（语域或地域串味 / 情感债务化 / 否定并置句架 / 套路微动作与虚泛修饰 / 心理桥词与先立后破）。\n- [疏密与换构] 点出上轮前 2 段与尾段起收句式，定本轮新排法（避连两段同主语起头，明确哪处过场可略过）：\n}}{{trim}}",
+      "role": "system",
+      "position": {
+        "type": "relative"
+      },
+      "extra": {
+        "分区": "调配",
+        "原标识": "255"
+      },
+      "groupName": "调配·思维链"
+    },
+    {
+      "op": "update",
+      "id": "277",
+      "name": "调配·主要",
+      "fromHashes": [
+        "9e4576384aa9b838"
+      ],
+      "toHash": "4d6b6a91ebe9225d",
+      "content": "严守以下七步顺序完整推演，不跳过、不合并、不缩水后半程（不背规则、不复述输入、不预写正文，试音单句除外）；用 `### ✦ 段名` 分段、`- [标签]：` 条列，`文风定调` 独立展开禁与净化合并。{{getvar::对话模式}}{{getvar::线上要求}}\n<blend>\n{{getvar::思考语言}}\n### ✦ 承接\n- [时地与隔离] 上拍停点与在场站位（禁空降）：\n{{getvar::现状场景cot}}\n{{getvar::日程表cot}}\n- [输入与边界] 拆清实有动作／台词（无写“未开口”）／心声（禁听见猜破）／戏外指引，依 <续写规则> 定落位与代写边界：\n\n### ✦ 世界\n{{getvar::产地cot}}\n{{getvar::认知cot}}\n{{getvar::攻略难度cot}}\n{{getvar::酒体cot}}\n{{getvar::沙拉cot}}\n\n### ✦ 立人\n- [原卡摘骨] 摘原设或前文 1 句实据定第一本能（换同属性模板成立即重写）：\n- [表里与私念] 仅凭眼前可见言行，定在场人此刻真私念与顾忌，落成具体语气、动作或半拍破绽（平缓期顺私事自然接手，宜留白则稳住原位）：\n{{getvar::设定取舍cot}}\n{{getvar::人物底盘cot}}\n{{getvar::人设调档cot}}\n{{getvar::特攻cot}}\n{{getvar::辅调cot}}\n{{getvar::角色cot}}\n{{getvar::平视cot}}\n{{getvar::配角cot}}\n{{getvar::恋爱总cot}}\n{{getvar::恋爱检查}}\n{{getvar::凝视cot}}\n{{getvar::自缝cot}}\n\n### ✦ 推戏\n- [去俗套分岔] 枪毙最省力的套路戏核（禁换壳复演，宜脱身留白则借信息差立张力）：{{getvar::打破套路}}\n- [步幅与分线] 依 <节奏步幅> 与 <分线双镜> 定详略、戏眼落点与主副镜切换：\n{{getvar::推进cot}}\n{{getvar::尾韵cot}}\n{{getvar::群像剧情cot}}\n{{getvar::拼桌cot}}\n{{getvar::后宫cot}}\n\n### ✦ 净化试音\n本步以下各栏必答禁跳过或合并（先清设定腔、护栏与语域，不代答下方文风）：\n- [去设定腔与抗重] ① 旧楼实抓禁区=？（从近 1～2 楼原文揪 2 个高频旧词、四字熟词、复读意象或句式模具本轮禁用；静态外貌封顶 1 次）｜② 显骨落手=？（1 处人物特质落进具体举止，禁贴标签）：\n- [上文纠偏] 复盘上轮：偏了直定回正法（人设/磨圆/收束过平）；未偏则定本轮防滑 1 处（不压平原设锋芒）：\n- [场景护栏]（扫过下方全部已注入的 `[标签]` 含自缝项，逐条保留 `[标签]` 换行作答，禁合并；常驻项与触发项写实落手，确未触发标“未触发（限8字原因）”，禁整行跳过）：\n{{getvar::配料检查}}\n{{getvar::杯面检查}}\n{{getvar::自缝cot1}}\n{{getvar::自缝cot2}}\n- [语域与净化]：\n{{getvar::净化cot}}\n{{getvar::双语cot}}\n- [声口锚定] 挑核心对手戏 1～2 句直定原世界自然靶句（只写对的不写错稿，无对白则锚 1 句本人短念头）：\n  ① 开口人＋情境 → 靶句=？\n  ② （有第二戏眼再填，无略）开口人＋情境 → 靶句=？\n{{getvar::收束优化cot}}\n\n### ✦ 文风定调\n（必答独立步，逐项展开已启用的文风思考；未开则简写 1 句本场冷暖与节奏）\n{{getvar::文风cot}}\n{{getvar::文风适配cot}}\n\n### ✦ 量\n- [人称与篇幅] 锁人称与焦点姓名（同段不跳），依 <words> 定详略：\n- [首句起手] 定正文首句具体动作/器物/原话切入点（接上步文风嗓音）：\n{{getvar::听酒思考}}\n{{getvar::豆瓣思考}}\n{{getvar::豆瓣梦男通用思考}}\n（闭合前自检：所有栏目已逐项带标签过目；若已开启尝酒，附 1 行本轮节点计划并标明 [八股] 等条件项仅命中时出，再闭合 `</blend>`）\n</blend>\n{{getvar::双语对白}}{{getvar::双语配置}}{{getvar::正文语言}}",
+      "role": "system",
+      "position": {
+        "type": "relative"
+      },
+      "extra": {
+        "分区": "调配",
+        "原标识": "255"
+      },
+      "groupName": "调配·思维链"
+    },
+    {
+      "op": "update",
+      "id": "defbb1d5-601d-4548-9e34-23046bfa23aa",
+      "name": "调配·原生思维链（推荐思维强度中/高）",
+      "fromHashes": [
+        "ebafc174e122bfc2"
+      ],
+      "toHash": "9f15dfbeca7d3528",
+      "content": "以下推演清单全部在原生内部思考中完整消化落实（逐项过脑，不漏已启用项）；内部思考重在人物潜台词、信息差取舍与避坑决策，不逐段预写正文、不背诵规则、不为凑冲突堆砌巧合或冗长舞台腔。显式 `<blend>` 严禁重抄内部思考，只输出精炼 5 行中文出杯定案（约 180～280 字），随后立即闭合 `</blend>`，严格按既定栏目顺序出杯。{{getvar::对话模式}}{{getvar::线上要求}}\n<内部推演清单>\n- 承接与边界：上拍停点、本轮起止时刻（确保酒签、状态栏与变量时间一致）、站位隔离、实有动作/台词/心声隔离、输入落位与代写红线；\n{{getvar::现状场景cot}}\n{{getvar::日程表cot}}\n- 世界与信息：舞台法则、文化坐标系与信息盲区；\n{{getvar::产地cot}}\n{{getvar::认知cot}}\n{{getvar::攻略难度cot}}\n{{getvar::酒体cot}}\n{{getvar::沙拉cot}}\n- 立人：原卡摘骨与第一本能（含句长、停顿与说话节奏，模板测试）、真私念与可见触动；\n{{getvar::设定取舍cot}}\n{{getvar::人物底盘cot}}\n{{getvar::人设调档cot}}\n{{getvar::特攻cot}}\n{{getvar::辅调cot}}\n{{getvar::角色cot}}\n{{getvar::平视cot}}\n{{getvar::配角cot}}\n{{getvar::恋爱总cot}}\n{{getvar::恋爱检查}}\n{{getvar::凝视cot}}\n{{getvar::自缝cot}}\n- 推戏：枪毙最省力的套路戏核（禁换壳复演同质桥段，宜脱身留白时借信息差立张力、禁为凑戏剧性硬截路或强加巧合）、步幅详略、连轮破僵与本轮实质落点；\n{{getvar::打破套路}}\n{{getvar::推进cot}}\n{{getvar::尾韵cot}}\n{{getvar::群像剧情cot}}\n{{getvar::拼桌cot}}\n{{getvar::后宫cot}}\n- 净化与定调：旧楼实抓禁区（从近 1～2 楼原文揪 2 个高频旧词、四字熟词、复读意象或句式模具本轮禁用，人物特质显骨不贴签）、上文纠偏与防滑（偏了直定回正，未偏定本轮防滑 1 处，不压平原设锋芒）、逐条核对下方已开护栏（不限条数、常驻必落、触发必答）、语域与旧楼回正、中文标点与词面硬控（非打断的补充转折一律改逗句号拆句禁破折号、旁白禁感叹号、落笔防同句重字病句、按节点执行已开启的尝酒抽检且条件项如八股仅命中时出）、声口与活球收束（末段必留未落定接口给对方，禁替其封闭收口）、已启用文风思考（不先写错稿）；\n{{getvar::配料检查}}\n{{getvar::杯面检查}}\n{{getvar::自缝cot1}}\n{{getvar::自缝cot2}}\n{{getvar::净化cot}}\n{{getvar::双语cot}}\n{{getvar::收束优化cot}}\n{{getvar::文风cot}}\n{{getvar::文风适配cot}}\n- 栏目与视角：人称焦点、篇幅详略、首句起手与外部栏目先后层级（酒签、顶部状态栏置于 `<content>` 之外，不串位不嵌套错层，变量标签严格照角色卡约定）；\n{{getvar::听酒思考}}\n{{getvar::豆瓣思考}}\n{{getvar::豆瓣梦男通用思考}}\n</内部推演清单>\n\n<blend>\n{{getvar::思考语言}}\n- 承接与立人：（1 句定清上拍停点、本轮落定时刻、代写边界、核心人物第一本能/真私念，及上轮纠偏或本轮 1 处防滑点）\n- 推戏与禁区：（1 句定清本轮实质落点、语言介质/本世界语感、实抓禁用的 2 个旧词/熟词或句式模具，并锚死禁破折号与防重字病句）\n- 声口定音：（1～2 句贴合原卡句长与语气的自然靶句，开双语时直接写 `<lang>/<zh>` 成对靶句，完成进正文前的中文气口切换）\n- 文风定调：（1 句落定所选文风的核心手法与浓度，附 1 句 15～25 字中段试音气口，取材须避开本场主线动作与核心道具，严禁复用进正文）\n- 起手与活球：（锁人称焦点、正文首句具体切入点、末段留给对方的未落定活球接口，确认外部栏目不串位；若已开尝酒，附 1 行本轮节点计划并标明 [八股] 等条件项仅命中时出）\n</blend>\n{{getvar::双语对白}}{{getvar::双语配置}}{{getvar::正文语言}}",
+      "role": "system",
+      "position": {
+        "type": "relative"
+      },
+      "extra": {
+        "分区": "调配",
+        "原标识": "255"
+      },
+      "groupName": "调配·思维链"
+    },
+    {
+      "op": "update",
+      "id": "190a271f-d7f7-474a-b79c-c25ff6fb3641",
+      "name": "尝酒·八股",
+      "fromHashes": [
+        "255962a33b355a01"
+      ],
+      "toHash": "89e25eaffd7ec959",
+      "content": "[尝酒项目·八股]\n节点：每 3～4 段回扫 1 次（条件触发）。仅当刚写段落确有漏网病灶时才开启 [八股]，唯一合法写法为“实抓原词或标点→后段正向替法”；刚写段落干净则整项直接略过，严禁以任何措辞输出检查通过、未命中或无违禁类报平安说明。\n命中必抓（对照刚写段落直揪 1～2 处真漏网，改法重心落在后段转向的实景动作、可见变化或即时体感，严禁顺手换成同语义场近义套词）：\n1. 标点与句架（首查）：非打断场景的破折号（补充、转折或同位说明一律改逗号、句号拆句）、旁白与内心感叹号、否定并置句架、心理桥词。\n2. 词面套路与快餐修饰：虚泛程度副词与模糊量词、千篇一律的微表情或生理套语、陈旧材质类现成快餐比喻、同个四字熟词或意象短间隔复读。\n3. 语域与情绪串味：把感情拉扯转译成账目筹码的债务化表述，非古风戏混入半文言虚词或古白话副词（改回现代标准通用虚词），以及偏离当前世界观与时代背景的跨时代、跨文化串味称谓与器物。\n分权底线：只拦上述通用 AI 病灶与串味，严禁把已挂 <所选文风> 明确声明的修辞密度、炼字、心声直融、特殊口吻或排版节奏当成八股磨平。",
+      "role": "system",
+      "position": {
+        "type": "relative"
+      },
+      "extra": {
+        "分区": "尝酒",
+        "原标识": "260"
+      },
+      "groupName": "尝酒·小cot"
+    },
+    {
+      "op": "update",
+      "id": "287",
+      "name": "尝酒·说话方式",
+      "fromHashes": [
+        "15cc54893646e951"
+      ],
+      "toHash": "a1776ab99ea6b8d9",
+      "content": "[尝酒项目·说话方式]\n节点：每个角色首次对白（含微信、短信等线上消息）前 1 次。\n对照 <对白去表演化与去水>、LANGUAGE_OVERRIDE 及已开滤网：核对贴人设气口、平时单句 5～35 字一拍一事；复数自称与指代、时间程度一律用完整中性词形（如“我们/这里/一点/刚才”），拦截书面排练腔、旁白声音标签，以及放松闲聊时滑出的儿化音、北方熟络口语骨架、中式市井客栈腔与当代网络热梗；命中即改回贴合原世界语域与人物教养的地域中立自然口语。",
+      "role": "system",
+      "position": {
+        "type": "relative"
+      },
+      "extra": {
+        "分区": "尝酒",
+        "原标识": "260"
+      },
+      "groupName": "尝酒·小cot"
+    },
+    {
+      "op": "update",
+      "id": "285",
+      "name": "尝酒·结尾优化",
+      "fromHashes": [
+        "2267ec5e9b8ef702"
+      ],
+      "toHash": "ccf67fa563ef22ad",
+      "content": "[尝酒项目·结尾优化]\n节点：`<content>` 末 2～3 段动笔前 1 次。注释中须直接写明本轮截停点（停在哪句寻常实话、顺手动作或眼前变化即刻闭合，后不补任何尾段），专检两刀：① 动作或话音落定即干脆收笔，砍掉末句后硬补的等待反应句、隔门背景音或景物器物微距拖拍段；② 拦下问句催答与去问号变相拷问、刻意压嗓抛哑谜，以及替 `<user>` 封闭离场或办完收口。",
+      "role": "system",
+      "position": {
+        "type": "relative"
+      },
+      "extra": {
+        "分区": "尝酒",
+        "原标识": "260"
+      },
+      "groupName": "尝酒·小cot"
+    },
+    {
+      "op": "update",
+      "id": "304",
+      "name": "推杯·起笔 卡cot1",
+      "fromHashes": [
+        "bc86c42ee5216de4"
+      ],
+      "toHash": "35b37af2ad857f44",
+      "content": "Start writing now with seed {{roll:1d999999}}. Complete ALL enabled steps and applicable guardrails inside <blend> without skipping or rushing the final steps. If 尝酒 is enabled, briefly list your planned inline <!-- 尝酒: ... --> checkpoints before closing </blend> (marking conditional checks like [八股] as emit-only-when-triggered), and execute them inside <content> per each item's trigger rule even if earlier turns do not show them. No English preamble, no aside before the outline.\nYour FIRST output tokens MUST be exactly:\n\n<blend>",
+      "role": "user",
+      "position": {
+        "type": "relative"
+      },
+      "extra": {
+        "分区": "推杯",
+        "原标识": "274"
+      },
+      "groupName": "推杯·破限"
+    },
+    {
+      "op": "update",
+      "id": "e64122df-57e0-47b4-a5db-f8d78ba2160c",
+      "name": "推杯·起笔 卡cot2",
+      "fromHashes": [
+        "a3b441bac80a817a"
+      ],
+      "toHash": "f0990552e0adda92",
+      "content": "Start writing now with seed {{roll:1d999999}}.\n[Scratchpad Format]\n- End native/internal thinking IMMEDIATELY after a single token (\"OK\").\n- <blend>...</blend> is your mandatory scratchpad: move ALL plot analysis and drafting inside <blend>.\n- Complete ALL 7 steps and every applicable enabled guardrail inside <blend>; never skip, merge, or rush the final steps.\n- Before closing </blend>, if 尝酒 is enabled, briefly list your planned inline <!-- 尝酒: ... --> checkpoints for this turn (explicitly mark conditional checks such as [八股] as emit-only-when-triggered).\n- Immediately after </blend>, output all enabled blocks in order through <content> and trailing blocks. When 尝酒 is enabled, you MUST execute its enabled checkpoints inside <content> per each item's trigger rule: always emit mandatory checkpoints, and emit conditional checks like [八股] ONLY when an actual flaw is caught (never write empty pass notices, and never omit enabled checkpoints just because earlier turns do not show them).\n- Output nothing before <blend>.",
+      "role": "user",
+      "position": {
+        "type": "relative"
+      },
+      "extra": {
+        "分区": "推杯",
+        "原标识": "274"
+      },
+      "groupName": "推杯·破限"
+    },
+    {
+      "op": "update",
+      "id": "81e6663f-df69-48db-a6d5-745c00f78c39",
+      "name": "推杯·起笔（不卡cot，4N/4C 原生思考用）",
+      "fromHashes": [
+        "b31890ece09d2d72"
+      ],
+      "toHash": "ca4cb2fa929ecdea",
+      "content": "Start writing now with seed {{roll:1d999999}}. Complete your full plot, character, style, and every applicable guardrail check inside native thinking without skipping or rushing the final steps, then output the concise <blend>...</blend> card (including a brief inline <!-- 尝酒: ... --> checkpoint note when 尝酒 is enabled, marking conditional checks like [八股] as emit-only-when-triggered) and proceed in the enabled block order. Inside <content>, if 尝酒 is enabled, execute all enabled checkpoints per each item's trigger rule (always emit mandatory checkpoints; emit conditional ones only when a real flaw is caught; never skip them even if earlier turns do not show them). Output nothing before <blend>.",
+      "role": "user",
+      "position": {
+        "type": "relative"
+      },
+      "extra": {
+        "分区": "推杯",
+        "原标识": "274"
+      },
+      "groupName": "推杯·破限"
+    }
+  ],
+  "regex": [
+    {
+      "op": "update",
+      "id": "8948a1f9-97ae-41b3-ab52-adc3d6458614",
+      "oldId": "8948a1f9-97ae-41b3-ab52-adc3d6458614",
+      "name": "[1]清除多余内容",
+      "matchNames": [
+        "[1]清除多余内容"
+      ],
+      "fromHashes": [
+        "0fafab125a01f412"
+      ],
+      "toHash": "ab95beadb7562351",
+      "item": {
+        "id": "8948a1f9-97ae-41b3-ab52-adc3d6458614",
+        "scriptName": "[1]清除多余内容",
+        "disabled": false,
+        "runOnEdit": true,
+        "findRegex": "/<finish>[\\s\\S]*?<\\/finish>|<disclaimer>[\\s\\S]*?<\\/disclaimer>|(?:<|＜|&lt;)[ \\t]*(?:!|！)[ \\t]*(?:--+|——|—|–)[\\s\\S]*?(?:--+|——|—|–)[ \\t]*(?:>|＞|&gt;)|<柜台单据>[\\s\\S]*?<\\/柜台单据>/gi",
+        "trimStrings": [],
+        "replaceString": "",
+        "placement": [
+          2
+        ],
+        "substituteRegex": 0,
+        "minDepth": null,
+        "maxDepth": null,
+        "markdownOnly": true,
+        "promptOnly": true
+      },
+      "preserveEnabled": true
+    },
+    {
+      "op": "update",
+      "id": "5520213d-dc47-4990-bb38-e8e151801785",
+      "oldId": "5520213d-dc47-4990-bb38-e8e151801785",
+      "name": "功能-清理极类程度副词",
+      "matchNames": [
+        "功能-清理极类程度副词"
+      ],
+      "fromHashes": [
+        "bead5e2b63b784c9"
+      ],
+      "toHash": "3badb1ea8519e78e",
+      "item": {
+        "id": "5520213d-dc47-4990-bb38-e8e151801785",
+        "scriptName": "功能-清理极类程度副词",
+        "disabled": false,
+        "runOnEdit": true,
+        "findRegex": "/(?<![积消终太无两南北磁电正负阴阳登皇至之穷罔御践紫玄])(?<!登峰造|无所不用其|穷凶|罪大恶)(?:极(?:其|为|度)(?:地(?![道方])|的(?!确))?(?=[\\u4e00-\\u9fa5])|极(?![其为限点致品目速乐刑度端差境星格峰简光昼夜地客权力少了的得着过吗呢吧啊呀嘛而之以于与和或且尽口言佳富具易盛必寒圈轴冠涡区域轨移锋渊性化值径角距板片柱耳靴数管拳障左右氪兔米狐越飞]|生[悲乐爱]|一时|泰来|反笑|则|坐标|大值|小值)(?=[\\u4e00-\\u9fa5]))/g",
+        "trimStrings": [],
+        "replaceString": "",
+        "placement": [
+          2
+        ],
+        "substituteRegex": 0,
+        "minDepth": null,
+        "maxDepth": null,
+        "markdownOnly": true,
+        "promptOnly": true
+      },
+      "preserveEnabled": true
+    },
+    {
+      "op": "update",
+      "id": "107d1c23-75bf-4c6c-a0cb-59b839e1837b",
+      "oldId": "107d1c23-75bf-4c6c-a0cb-59b839e1837b",
+      "name": "杀难以觉察/微不可查[需要再开]",
+      "matchNames": [
+        "杀难以觉察/微不可查[需要再开]",
+        "杀几乎/难以觉察/微不可查[需要再开]"
+      ],
+      "fromHashes": [
+        "a4a111e49dd1efb4"
+      ],
+      "toHash": "8baaf2462152aa0a",
+      "item": {
+        "id": "107d1c23-75bf-4c6c-a0cb-59b839e1837b",
+        "scriptName": "杀难以觉察/微不可查[需要再开]",
+        "disabled": false,
+        "runOnEdit": true,
+        "findRegex": "/(?<!(?:[令让使叫外常旁]人|都|得|、|极|很|太|最))(?:(?:难以|不易)(?:觉察|察觉)|(?:微|几)不可(?:查|察|闻|见))[的地]/g",
+        "trimStrings": [],
+        "replaceString": "",
+        "placement": [
+          2
+        ],
+        "substituteRegex": 0,
+        "minDepth": null,
+        "maxDepth": null,
+        "markdownOnly": true,
+        "promptOnly": true
+      },
+      "preserveEnabled": true
+    },
+    {
+      "op": "add",
+      "id": "679cc354-2052-4176-bbe2-e3fb1352f6df",
+      "name": "功能-非打断破折号防增殖",
+      "toHash": "1f40d64507417523",
+      "item": {
+        "id": "679cc354-2052-4176-bbe2-e3fb1352f6df",
+        "scriptName": "功能-非打断破折号防增殖",
+        "findRegex": "/(?:(?<=[\\u4e00-\\u9fa5》）】”’」』])(?<![。！？][”’」』])[ \\t]*——[ \\t]*(?=[\\u4e00-\\u9fa5A-Za-z0-9“‘「『《（(【])|(?<=[A-Za-z0-9])[ \\t]*——[ \\t]*(?=[\\u4e00-\\u9fa5“‘「『《（(【]))(?![^<>]*>)(?![^<]*<\\/(?:lang|dp)\\s*>)(?=[\\s\\S]*?<\\/content\\s*>)(?=[^<]*(?:<(?!\\/?content\\b)[^<]*)*<\\/content\\s*>)/gi",
+        "replaceString": "，",
+        "trimStrings": [],
+        "placement": [
+          2
+        ],
+        "disabled": false,
+        "markdownOnly": false,
+        "promptOnly": true,
+        "runOnEdit": true,
+        "substituteRegex": 0,
+        "minDepth": null,
+        "maxDepth": null
+      },
+      "fromHashes": [
+        "0038f0cb954d62cb"
+      ]
+    },
+    {
+      "op": "disable",
+      "id": "bd68d046-02b7-48f4-86ac-937e0afb18c3",
+      "name": "[3]清除尝酒",
+      "matchNames": [
+        "[3]清除尝酒"
+      ],
+      "fromHashes": [
+        "5abc555de2b46133"
+      ]
+    }
+  ],
+  "scripts": [],
+  "digest": "e618ab5c002cd19e"
+}
