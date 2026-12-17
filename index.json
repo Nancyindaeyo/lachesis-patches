@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-17T15:45:14.285Z",
+  "updatedAt": "2026-12-17T15:58:56.906Z",
   "patches": [
     {
       "id": "1.92.2",
@@ -12,7 +12,7 @@
         "1.92",
         "1.921"
       ],
-      "tag": "idx-20261217154514",
+      "tag": "idx-20261217155856",
       "file": "patches/1.92.2.json",
       "date": "2026-12-17",
       "counts": {
@@ -21,8 +21,29 @@
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "280eb529e348f41d",
-      "sha256": "5f00190cf8f426a9122d64c18748a2d57eec7ba34296c2ed5954a5b51c7ad2b3"
+      "digest": "ae9db2a969d35795",
+      "sha256": "c735f16153169bbf97d52cc7ea7690704688d52155c4b4081b184bff066a52a4"
+    },
+    {
+      "id": "1.92.2-c-assets",
+      "title": "V1.922 · C包：正则精修与 3 核心脚本升级",
+      "summary": "单独正则与脚本包（5 正则＋3 核心脚本）：自动关闭 #14 极类与 [3]清除尝酒、合并 [1]、新增 #18 破折号防增殖；升级悬浮球、出杯 1.8.7 与一键新旧缝合（选装库支持多选安装与卸载一次提交）",
+      "channel": "beta",
+      "targets": [
+        "1.92",
+        "1.921"
+      ],
+      "tag": "idx-20261217155856",
+      "file": "patches/1.92.2-c-assets.json",
+      "date": "2026-12-17",
+      "counts": {
+        "prompts": 0,
+        "regex": 5,
+        "scripts": 3
+      },
+      "hasScripts": true,
+      "digest": "cd985184586eea46",
+      "sha256": "89725d5b6d6d2cc0cb7bded3098e793509d437790b607c12a9d46ae25f769ad0"
     },
     {
       "id": "1.92.2-a-styles",
@@ -65,27 +86,6 @@
       "hasScripts": false,
       "digest": "457c1580044db978",
       "sha256": "f35928fab0dff56e3c4405ed59fbfd29184f0c162996f950e22e1069b39eb248"
-    },
-    {
-      "id": "1.92.2-c-assets",
-      "title": "V1.922 · C包：正则精修与 3 核心脚本升级",
-      "summary": "单独正则与脚本包（5 正则＋3 核心脚本）：自动关闭 #14 极类与 [3]清除尝酒、合并 [1]、新增 #18 破折号防增殖；升级悬浮球、出杯 1.8.7 与一键新旧缝合（选装库支持多选安装与卸载一次提交）",
-      "channel": "beta",
-      "targets": [
-        "1.92",
-        "1.921"
-      ],
-      "tag": "idx-20261217152225",
-      "file": "patches/1.92.2-c-assets.json",
-      "date": "2026-12-17",
-      "counts": {
-        "prompts": 0,
-        "regex": 5,
-        "scripts": 3
-      },
-      "hasScripts": true,
-      "digest": "1a1ef27c29595796",
-      "sha256": "af63422cead73b0bfd211b95a70bec70dea0415583e507a618439c52e6ba426e"
     },
     {
       "id": "1.92.1",
