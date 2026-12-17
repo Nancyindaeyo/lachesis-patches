@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-17T15:22:25.951Z",
+  "updatedAt": "2026-12-17T15:30:49.094Z",
   "patches": [
     {
       "id": "1.92.2",
@@ -175,15 +175,15 @@
       "name": "拉刻西斯-滤味工坊",
       "label": "滤味工坊",
       "summary": "免正则去八股、语域净化、单处精准撤回、跨楼复读防线与 AI 润色诊改台。",
-      "version": "2.4.0",
+      "version": "2.4.1",
       "channel": "stable",
-      "tag": "idx-20261217152225",
+      "tag": "idx-20261217153049",
       "file": "addons/flavor.json",
-      "sizeKB": 279.8,
+      "sizeKB": 283.4,
       "date": "2026-12-17",
-      "toHash": "4e04b35436425caa",
-      "digest": "846947a8b5876be4",
-      "sha256": "50d91f2a76d4671b33763abcab86ace286e28ee71f6840152017b3ac92a416ef"
+      "toHash": "68fcad3ea1197c6c",
+      "digest": "22afb3053fc79e0b",
+      "sha256": "16e733650a0ce8249b413c1e8f873434f11b077c723696eeef3fb6dc6891e45b"
     },
     {
       "key": "barcot",
