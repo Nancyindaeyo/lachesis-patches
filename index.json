@@ -1,8 +1,92 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-17T13:24:32.764Z",
+  "updatedAt": "2026-12-17T15:06:17.862Z",
   "patches": [
+    {
+      "id": "1.92.2",
+      "title": "V1.922 内测整合大包（文风＋CoT净化终稿＋正则＋3核心脚本）",
+      "summary": "一步到位从 1.92 / 1.921 升至 1.922：含 25 条文风、13 条 CoT/叙事瘦身防静默终稿、5 条正则（自动关 #14/[3]＋新增破折号防增殖）与 3 个核心脚本最新重构版（悬浮球支持直接卸载选装脚本＋出杯 1.8.7＋缝合选装库）",
+      "channel": "beta",
+      "targets": [
+        "1.92",
+        "1.921"
+      ],
+      "tag": "idx-20261217150617",
+      "file": "patches/1.92.2.json",
+      "date": "2026-12-17",
+      "counts": {
+        "prompts": 38,
+        "regex": 5,
+        "scripts": 3
+      },
+      "hasScripts": true,
+      "digest": "36c58c0d55101ff1",
+      "sha256": "b113c4cdee72cfd9216f57ff2197899e7fe398d769b4edab703cabefb356e2d3"
+    },
+    {
+      "id": "1.92.2-a-styles",
+      "title": "V1.922 · A包：文风扩充与全库去文言虚词",
+      "summary": "单独文风包（25 条）：新增第 34 款「香气·精译文本」、精修西幻远旅/苦杏仁/金鱼灯/游光意识、20 款非古风文风＋自适配 CoT 无损去文言虚词、同步文风菜单与柜台（33→34）",
+      "channel": "beta",
+      "targets": [
+        "1.92",
+        "1.921"
+      ],
+      "tag": "idx-20261217150617",
+      "file": "patches/1.92.2-a-styles.json",
+      "date": "2026-12-17",
+      "counts": {
+        "prompts": 25,
+        "regex": 0,
+        "scripts": 0
+      },
+      "hasScripts": false,
+      "digest": "7e23c25c0a4ab92a",
+      "sha256": "1679cd1cebdbacd8d24d6ceaa85f12c1c736ea1ec6492099d8accdff9920931e"
+    },
+    {
+      "id": "1.92.2-b-entries",
+      "title": "V1.922 · B包：CoT 尝酒防静默与叙事净化瘦身终稿",
+      "summary": "单独核心条目包（13 条，净省 -1,013 字）：[CoT-03] 9 条破解「尝酒·八股」静默＋斩断草稿传染链；[叙事-03] 4 条句法净化与三套分线双镜终稿（北方配角中性锚/删ABO/旧港不古风）",
+      "channel": "beta",
+      "targets": [
+        "1.92",
+        "1.921"
+      ],
+      "tag": "idx-20261217150617",
+      "file": "patches/1.92.2-b-entries.json",
+      "date": "2026-12-17",
+      "counts": {
+        "prompts": 13,
+        "regex": 0,
+        "scripts": 0
+      },
+      "hasScripts": false,
+      "digest": "afea3c002ed5a26c",
+      "sha256": "c45c7104e0ee51e8e711ab39b03aee7d380894d5a2532d7925017ec42b1bb1c6"
+    },
+    {
+      "id": "1.92.2-c-assets",
+      "title": "V1.922 · C包：正则精修与 3 核心脚本升级",
+      "summary": "单独正则与脚本包（5 正则＋3 核心脚本）：自动关闭 #14 极类与 [3]清除尝酒、合并 [1]、新增 #18 破折号防增殖；升级悬浮球（支持直接卸载选装工具）、出杯 1.8.7 与一键新旧缝合",
+      "channel": "beta",
+      "targets": [
+        "1.92",
+        "1.921"
+      ],
+      "tag": "idx-20261217150617",
+      "file": "patches/1.92.2-c-assets.json",
+      "date": "2026-12-17",
+      "counts": {
+        "prompts": 0,
+        "regex": 5,
+        "scripts": 3
+      },
+      "hasScripts": true,
+      "digest": "26a8322a9a77fe62",
+      "sha256": "31b6706ba393dd25e214ebd170fe3d03d9f62425bcc70384df020b14ae83791e"
+    },
     {
       "id": "1.92.1",
       "title": "V1.921 整合大包（A文风 + B机制正则全量）",
@@ -74,7 +158,7 @@
       "summary": "酒签目录、拾句书摘、单章复制与高清 PNG/ZIP/TXT/HTML 导出。",
       "version": "1.93",
       "channel": "stable",
-      "tag": "idx-20261217132432",
+      "tag": "idx-20261217150617",
       "file": "addons/catalog.json",
       "sizeKB": 241.7,
       "date": "2026-12-17",
@@ -91,15 +175,15 @@
       "name": "拉刻西斯-滤味工坊",
       "label": "滤味工坊",
       "summary": "免正则去八股、语域净化、单处精准撤回、跨楼复读防线与 AI 润色诊改台。",
-      "version": "2.1.0",
+      "version": "2.4.0",
       "channel": "stable",
-      "tag": "idx-20261217132432",
+      "tag": "idx-20261217150617",
       "file": "addons/flavor.json",
-      "sizeKB": 205.1,
+      "sizeKB": 279.8,
       "date": "2026-12-17",
-      "toHash": "43b4c9adc672dd13",
-      "digest": "b48d6b60722dc8b6",
-      "sha256": "6a5e25a6e88650be2c2a886f74aa8ecc0dba4f2ec1d423c1de6bd54cad8204bf"
+      "toHash": "4e04b35436425caa",
+      "digest": "846947a8b5876be4",
+      "sha256": "50d91f2a76d4671b33763abcab86ace286e28ee71f6840152017b3ac92a416ef"
     },
     {
       "key": "barcot",
@@ -113,7 +197,7 @@
       "summary": "思维链伴读与调酒交互图鉴脚本。",
       "version": "1.93",
       "channel": "stable",
-      "tag": "idx-20261217132432",
+      "tag": "idx-20261217150617",
       "file": "addons/barcot.json",
       "sizeKB": 140.3,
       "date": "2026-12-17",
@@ -133,7 +217,7 @@
       "summary": "命中率、TTL 保鲜计时、破缓存归因、避雷体检与费用估算（单点采集，按需安装）。",
       "version": "1.1.0",
       "channel": "stable",
-      "tag": "idx-20261217132432",
+      "tag": "idx-20261217150617",
       "file": "addons/cache.json",
       "sizeKB": 86.4,
       "date": "2026-12-17",
@@ -154,7 +238,7 @@
       "summary": "正文段评美化与频道规则管理，与「🔖弹幕·正文段评」同开同关。",
       "version": "1.1.4",
       "channel": "stable",
-      "tag": "idx-20261217132432",
+      "tag": "idx-20261217150617",
       "file": "addons/danmaku.json",
       "sizeKB": 39.7,
       "date": "2026-12-17",
@@ -173,7 +257,7 @@
       "summary": "头部与末尾文本多槽位快捷切换。",
       "version": "1.93",
       "channel": "stable",
-      "tag": "idx-20261217132432",
+      "tag": "idx-20261217150617",
       "file": "addons/inject.json",
       "sizeKB": 19.5,
       "date": "2026-12-17",
@@ -195,7 +279,7 @@
       "summary": "酒外戏无放回抽签，整池玩完自动洗牌；开启时自动补开共用格式规则。",
       "version": "1.93",
       "channel": "stable",
-      "tag": "idx-20261217132432",
+      "tag": "idx-20261217150617",
       "file": "addons/theaterDeck.json",
       "sizeKB": 17.5,
       "date": "2026-12-17",
