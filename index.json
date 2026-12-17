@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-16T15:46:32.174Z",
+  "updatedAt": "2026-12-17T13:24:32.764Z",
   "patches": [
     {
       "id": "1.92.1",
@@ -59,6 +59,149 @@
       "hasScripts": false,
       "digest": "e618ab5c002cd19e",
       "sha256": "af458c55d64b81b21e3964aa7b8aad55197f298be14fb5f204ade3d7feba187c"
+    }
+  ],
+  "addons": [
+    {
+      "key": "catalog",
+      "id": "f0c5e24d-cb42-4204-8200-7f9e89b72b5b",
+      "ids": [
+        "f0c5e24d-cb42-4204-8200-7f9e89b72b5b",
+        "da64b045-37b3-4a75-bddf-f996057aedbe"
+      ],
+      "name": "拉刻西斯-章节目录",
+      "label": "章节目录",
+      "summary": "酒签目录、拾句书摘、单章复制与高清 PNG/ZIP/TXT/HTML 导出。",
+      "version": "1.93",
+      "channel": "stable",
+      "tag": "idx-20261217132432",
+      "file": "addons/catalog.json",
+      "sizeKB": 241.7,
+      "date": "2026-12-17",
+      "toHash": "ea398e3c8dcc3cf8",
+      "digest": "0521cdf69d548078",
+      "sha256": "7bcfbfacf7c6bbe5d994cc9a0a640eeda70fc65c5d96a45aaefbeee39c8e1ea4"
+    },
+    {
+      "key": "flavor",
+      "id": "b7c4e8a2-9d31-4f6a-8e15-3a9f72c1d408",
+      "ids": [
+        "b7c4e8a2-9d31-4f6a-8e15-3a9f72c1d408"
+      ],
+      "name": "拉刻西斯-滤味工坊",
+      "label": "滤味工坊",
+      "summary": "免正则去八股、语域净化、单处精准撤回、跨楼复读防线与 AI 润色诊改台。",
+      "version": "2.1.0",
+      "channel": "stable",
+      "tag": "idx-20261217132432",
+      "file": "addons/flavor.json",
+      "sizeKB": 205.1,
+      "date": "2026-12-17",
+      "toHash": "43b4c9adc672dd13",
+      "digest": "b48d6b60722dc8b6",
+      "sha256": "6a5e25a6e88650be2c2a886f74aa8ecc0dba4f2ec1d423c1de6bd54cad8204bf"
+    },
+    {
+      "key": "barcot",
+      "id": "77612eca-51cd-494b-a0fd-3a0cf61b1f50",
+      "ids": [
+        "77612eca-51cd-494b-a0fd-3a0cf61b1f50",
+        "7b4ab860-68bc-4e86-be21-ce8268f7ca4b"
+      ],
+      "name": "拉刻西斯 · 吧台调酒（思维链伴读交互脚本）",
+      "label": "吧台调酒图鉴",
+      "summary": "思维链伴读与调酒交互图鉴脚本。",
+      "version": "1.93",
+      "channel": "stable",
+      "tag": "idx-20261217132432",
+      "file": "addons/barcot.json",
+      "sizeKB": 140.3,
+      "date": "2026-12-17",
+      "toHash": "6a9522d3f00e7fbb",
+      "digest": "385a624bf530798b",
+      "sha256": "97e71fcb1358c1ae30dffe283d2cdb48fbc3707f36636d3c4396bd6377a78628"
+    },
+    {
+      "key": "cache",
+      "id": "f0e16c73-dab5-45e9-bc76-6105497e9a23",
+      "ids": [
+        "f0e16c73-dab5-45e9-bc76-6105497e9a23",
+        "8c4f1d2e-9b7a-4e63-a512-7d3f8c2a9b10"
+      ],
+      "name": "拉刻西斯-缓存监控",
+      "label": "缓存监控",
+      "summary": "命中率、TTL 保鲜计时、破缓存归因、避雷体检与费用估算（单点采集，按需安装）。",
+      "version": "1.1.0",
+      "channel": "stable",
+      "tag": "idx-20261217132432",
+      "file": "addons/cache.json",
+      "sizeKB": 86.4,
+      "date": "2026-12-17",
+      "toHash": "d3c22dc3402b9d55",
+      "digest": "8c44afd47db37e5e",
+      "sha256": "9072115a01d46a923af8dbe484c11ef4def3efb28fcc21610d51964c8b50c025"
+    },
+    {
+      "key": "danmaku",
+      "id": "2dda8613-5c98-468e-9cb1-7f4854db0029",
+      "ids": [
+        "2dda8613-5c98-468e-9cb1-7f4854db0029",
+        "1d469ed9-7ba1-44dd-8ee5-b03fb3666eab",
+        "edc922a6-6c92-464c-ab2d-e6a5e7c3d755"
+      ],
+      "name": "拉刻西斯-段评美化",
+      "label": "正文段评",
+      "summary": "正文段评美化与频道规则管理，与「🔖弹幕·正文段评」同开同关。",
+      "version": "1.1.4",
+      "channel": "stable",
+      "tag": "idx-20261217132432",
+      "file": "addons/danmaku.json",
+      "sizeKB": 39.7,
+      "date": "2026-12-17",
+      "toHash": "574890be2d1f94fe",
+      "digest": "a305ef173ea9296d",
+      "sha256": "e01776596df96726b3c743bd327e4c0b78c23a300a516a1410ff661f074167e7"
+    },
+    {
+      "key": "inject",
+      "id": "aae7d033-e62f-4b84-a1d2-9af62f008b5c",
+      "ids": [
+        "aae7d033-e62f-4b84-a1d2-9af62f008b5c"
+      ],
+      "name": "拉刻西斯-文本注入",
+      "label": "文本注入",
+      "summary": "头部与末尾文本多槽位快捷切换。",
+      "version": "1.93",
+      "channel": "stable",
+      "tag": "idx-20261217132432",
+      "file": "addons/inject.json",
+      "sizeKB": 19.5,
+      "date": "2026-12-17",
+      "toHash": "929f7555acb28f23",
+      "digest": "131382e120b65b1d",
+      "sha256": "f2b1dee83878d8bff65dc7a29b33b1eb068931efd0696c89fcb295917bcf7710"
+    },
+    {
+      "key": "theaterDeck",
+      "id": "e0ed136a-ff8e-4bcd-ba08-21617bf8e9e9",
+      "ids": [
+        "e0ed136a-ff8e-4bcd-ba08-21617bf8e9e9",
+        "bfdb56ad-ac47-409f-9b5f-112fe2fc6498",
+        "161bae4a-3087-4427-ae7c-d85ee377bbac",
+        "fa5449b9-3dd8-448f-93f3-f3e818da1ff0"
+      ],
+      "name": "拉刻西斯 · 小剧场无放回抽签",
+      "label": "小剧场抽签",
+      "summary": "酒外戏无放回抽签，整池玩完自动洗牌；开启时自动补开共用格式规则。",
+      "version": "1.93",
+      "channel": "stable",
+      "tag": "idx-20261217132432",
+      "file": "addons/theaterDeck.json",
+      "sizeKB": 17.5,
+      "date": "2026-12-17",
+      "toHash": "754f15e42cc8bd32",
+      "digest": "66ffd18150c56ea3",
+      "sha256": "f8929bd88c90a3d89a7b62e4af5ddf52306ced37e7fcac4c3436edefc8dc5d81"
     }
   ]
 }
