@@ -1,18 +1,18 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-17T15:06:17.862Z",
+  "updatedAt": "2026-12-17T15:22:25.951Z",
   "patches": [
     {
       "id": "1.92.2",
       "title": "V1.922 内测整合大包（文风＋CoT净化终稿＋正则＋3核心脚本）",
-      "summary": "一步到位从 1.92 / 1.921 升至 1.922：含 25 条文风、13 条 CoT/叙事瘦身防静默终稿、5 条正则（自动关 #14/[3]＋新增破折号防增殖）与 3 个核心脚本最新重构版（悬浮球支持直接卸载选装脚本＋出杯 1.8.7＋缝合选装库）",
+      "summary": "一步到位从 1.92 / 1.921 升至 1.922：含 25 条文风、13 条 CoT/叙事瘦身防静默终稿、5 条正则（自动关 #14/[3]＋新增破折号防增殖）与 3 个核心脚本最新重构版（悬浮球清爽工具页＋选装工具库支持多选安装/卸载只刷新1次＋出杯 1.8.7）",
       "channel": "beta",
       "targets": [
         "1.92",
         "1.921"
       ],
-      "tag": "idx-20261217150617",
+      "tag": "idx-20261217152225",
       "file": "patches/1.92.2.json",
       "date": "2026-12-17",
       "counts": {
@@ -21,8 +21,8 @@
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "36c58c0d55101ff1",
-      "sha256": "b113c4cdee72cfd9216f57ff2197899e7fe398d769b4edab703cabefb356e2d3"
+      "digest": "fd9374496a0161c1",
+      "sha256": "bc387acd5c3bcbbecc22b73a85139af0c614329d7a4d680b4626b1984a06584f"
     },
     {
       "id": "1.92.2-a-styles",
@@ -33,7 +33,7 @@
         "1.92",
         "1.921"
       ],
-      "tag": "idx-20261217150617",
+      "tag": "idx-20261217152225",
       "file": "patches/1.92.2-a-styles.json",
       "date": "2026-12-17",
       "counts": {
@@ -54,7 +54,7 @@
         "1.92",
         "1.921"
       ],
-      "tag": "idx-20261217150617",
+      "tag": "idx-20261217152225",
       "file": "patches/1.92.2-b-entries.json",
       "date": "2026-12-17",
       "counts": {
@@ -69,13 +69,13 @@
     {
       "id": "1.92.2-c-assets",
       "title": "V1.922 · C包：正则精修与 3 核心脚本升级",
-      "summary": "单独正则与脚本包（5 正则＋3 核心脚本）：自动关闭 #14 极类与 [3]清除尝酒、合并 [1]、新增 #18 破折号防增殖；升级悬浮球（支持直接卸载选装工具）、出杯 1.8.7 与一键新旧缝合",
+      "summary": "单独正则与脚本包（5 正则＋3 核心脚本）：自动关闭 #14 极类与 [3]清除尝酒、合并 [1]、新增 #18 破折号防增殖；升级悬浮球、出杯 1.8.7 与一键新旧缝合（选装库支持多选安装与卸载一次提交）",
       "channel": "beta",
       "targets": [
         "1.92",
         "1.921"
       ],
-      "tag": "idx-20261217150617",
+      "tag": "idx-20261217152225",
       "file": "patches/1.92.2-c-assets.json",
       "date": "2026-12-17",
       "counts": {
@@ -84,8 +84,8 @@
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "26a8322a9a77fe62",
-      "sha256": "31b6706ba393dd25e214ebd170fe3d03d9f62425bcc70384df020b14ae83791e"
+      "digest": "1a1ef27c29595796",
+      "sha256": "af63422cead73b0bfd211b95a70bec70dea0415583e507a618439c52e6ba426e"
     },
     {
       "id": "1.92.1",
@@ -158,7 +158,7 @@
       "summary": "酒签目录、拾句书摘、单章复制与高清 PNG/ZIP/TXT/HTML 导出。",
       "version": "1.93",
       "channel": "stable",
-      "tag": "idx-20261217150617",
+      "tag": "idx-20261217152225",
       "file": "addons/catalog.json",
       "sizeKB": 241.7,
       "date": "2026-12-17",
@@ -177,7 +177,7 @@
       "summary": "免正则去八股、语域净化、单处精准撤回、跨楼复读防线与 AI 润色诊改台。",
       "version": "2.4.0",
       "channel": "stable",
-      "tag": "idx-20261217150617",
+      "tag": "idx-20261217152225",
       "file": "addons/flavor.json",
       "sizeKB": 279.8,
       "date": "2026-12-17",
@@ -197,7 +197,7 @@
       "summary": "思维链伴读与调酒交互图鉴脚本。",
       "version": "1.93",
       "channel": "stable",
-      "tag": "idx-20261217150617",
+      "tag": "idx-20261217152225",
       "file": "addons/barcot.json",
       "sizeKB": 140.3,
       "date": "2026-12-17",
@@ -217,7 +217,7 @@
       "summary": "命中率、TTL 保鲜计时、破缓存归因、避雷体检与费用估算（单点采集，按需安装）。",
       "version": "1.1.0",
       "channel": "stable",
-      "tag": "idx-20261217150617",
+      "tag": "idx-20261217152225",
       "file": "addons/cache.json",
       "sizeKB": 86.4,
       "date": "2026-12-17",
@@ -238,7 +238,7 @@
       "summary": "正文段评美化与频道规则管理，与「🔖弹幕·正文段评」同开同关。",
       "version": "1.1.4",
       "channel": "stable",
-      "tag": "idx-20261217150617",
+      "tag": "idx-20261217152225",
       "file": "addons/danmaku.json",
       "sizeKB": 39.7,
       "date": "2026-12-17",
@@ -257,7 +257,7 @@
       "summary": "头部与末尾文本多槽位快捷切换。",
       "version": "1.93",
       "channel": "stable",
-      "tag": "idx-20261217150617",
+      "tag": "idx-20261217152225",
       "file": "addons/inject.json",
       "sizeKB": 19.5,
       "date": "2026-12-17",
@@ -279,7 +279,7 @@
       "summary": "酒外戏无放回抽签，整池玩完自动洗牌；开启时自动补开共用格式规则。",
       "version": "1.93",
       "channel": "stable",
-      "tag": "idx-20261217150617",
+      "tag": "idx-20261217152225",
       "file": "addons/theaterDeck.json",
       "sizeKB": 17.5,
       "date": "2026-12-17",
