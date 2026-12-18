@@ -1,18 +1,18 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-18T13:19:18.419Z",
+  "updatedAt": "2026-12-18T17:54:50.593Z",
   "patches": [
     {
       "id": "1.92.2",
       "title": "V1.922 内测整合大包（文风＋CoT净化终稿＋正则＋3核心脚本）",
-      "summary": "一步到位从 1.92 / 1.921 / 旧1.922 升至最新内测：含 25 条文风、14 条 CoT/叙事/骰子重构终稿（打破套路解绑人设越权＋7+2可弃用微杠杆）、5 条正则与 3 个核心脚本最新重构版（悬浮球清爽工具页＋选装库多选安装卸载＋出杯 1.8.7）",
+      "summary": "一步到位从 1.92 / 1.921 / 旧1.922 升至最新内测：含 25 条文风、14 条 CoT/叙事/骰子重构终稿、5 条正则与 3 个核心脚本最新版（悬浮球清爽工具页＋出杯 1.8.7 卡CoT跳思考/单U世界书搬运/2档json＋一键新旧缝合整组结构迁移）",
       "channel": "beta",
       "targets": [
         "1.92",
         "1.921"
       ],
-      "tag": "idx-20261218131918",
+      "tag": "idx-20261218175450",
       "file": "patches/1.92.2.json",
       "date": "2026-12-18",
       "counts": {
@@ -21,19 +21,19 @@
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "8e71fb0de8a53abb",
-      "sha256": "941a5dd93c89b183a3d424a23fd0dd59836ba17a4f23ea634506adcd3c4094f1"
+      "digest": "3ce118d7eff71135",
+      "sha256": "70a474e6b4470fe420eaf230f45524b67d616fc9dbc971bd98ffd9169182a014"
     },
     {
       "id": "1.92.2-c-assets",
       "title": "V1.922 · C包：正则精修与 3 核心脚本升级",
-      "summary": "单独正则与脚本包（5 正则＋3 核心脚本）：自动关闭 #14 极类与 [3]清除尝酒、合并 [1]、新增 #18 破折号防增殖；升级悬浮球、出杯 1.8.7 与一键新旧缝合（选装库支持多选安装与卸载一次提交）",
+      "summary": "单独正则与脚本包（5 正则＋3 核心脚本）：自动关闭 #14 极类与 [3]清除尝酒、合并 [1]、新增 #18 破折号防增殖；升级悬浮球、出杯 1.8.7（卡CoT跳思考/单U搬运/2档json）与一键新旧缝合（新增整组结构迁移 moves＋选装库多选安装卸载）",
       "channel": "beta",
       "targets": [
         "1.92",
         "1.921"
       ],
-      "tag": "idx-20261218131918",
+      "tag": "idx-20261218175450",
       "file": "patches/1.92.2-c-assets.json",
       "date": "2026-12-18",
       "counts": {
@@ -42,8 +42,8 @@
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "636a5170ad3abbf8",
-      "sha256": "bfa6c4a4a23392541bd2f68aa8d35c1dcc69009dd362dbc57d10932c5b74f0c2"
+      "digest": "3f4ca29a7906fb2e",
+      "sha256": "7902c64fa0309908df32ed3c48fed4708808d4b76d62d191fcdff17f2fd18b0f"
     },
     {
       "id": "1.92.2-a-styles",
@@ -175,15 +175,15 @@
       "name": "拉刻西斯-滤味工坊",
       "label": "滤味工坊",
       "summary": "免正则去八股、语域净化、单处精准撤回、跨楼复读防线与 AI 润色诊改台。",
-      "version": "2.4.4",
+      "version": "2.4.5",
       "channel": "stable",
-      "tag": "idx-20261218131918",
+      "tag": "idx-20261218175450",
       "file": "addons/flavor.json",
-      "sizeKB": 308.5,
+      "sizeKB": 318.3,
       "date": "2026-12-18",
-      "toHash": "e475d81b4e4359eb",
-      "digest": "9455705a9c72f5d2",
-      "sha256": "3bba6a32b037c926e64b7e0d106c46a161139b9225c05e0a4871d031ae00403f"
+      "toHash": "55480a60d9a26e92",
+      "digest": "1f689db5725a6091",
+      "sha256": "c1f07d08f2bc52bd8e1d37b4059b6a50177e6f0a5798da405678a1fbe81acc06"
     },
     {
       "key": "barcot",
