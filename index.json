@@ -1,40 +1,88 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-18T17:54:50.593Z",
+  "updatedAt": "2026-12-18T18:48:58.102Z",
   "patches": [
     {
-      "id": "1.92.2",
-      "title": "V1.922 内测整合大包（文风＋CoT净化终稿＋正则＋3核心脚本）",
-      "summary": "一步到位从 1.92 / 1.921 / 旧1.922 升至最新内测：含 25 条文风、14 条 CoT/叙事/骰子重构终稿、5 条正则与 3 个核心脚本最新版（悬浮球清爽工具页＋出杯 1.8.7 卡CoT跳思考/单U世界书搬运/2档json＋一键新旧缝合整组结构迁移）",
+      "id": "1.93",
+      "title": "V1.93 内测整合大包（文风2.0全库＋香气后置＋CoT/夜色/强制爱终稿＋正则＋3核心脚本）",
+      "summary": "一步到位从 1.92 / 1.921 / 1.922 升至 V1.93 内测：含 1 项整组迁移（香气 49 条搬至来稿下方，自带走区间内自建文风）、40 条文风 2.0 全库升级、21 条 CoT/夜色cot硬接线/原生思维链标测试中/强制爱/净化终稿、5 条正则与 3 核心脚本最新版",
       "channel": "beta",
       "targets": [
         "1.92",
-        "1.921"
+        "1.921",
+        "1.922"
       ],
-      "tag": "idx-20261218175450",
-      "file": "patches/1.92.2.json",
+      "tag": "idx-20261218184858",
+      "file": "patches/1.93.json",
       "date": "2026-12-18",
       "counts": {
-        "prompts": 39,
+        "moves": 1,
+        "prompts": 61,
         "regex": 5,
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "3ce118d7eff71135",
-      "sha256": "70a474e6b4470fe420eaf230f45524b67d616fc9dbc971bd98ffd9169182a014"
+      "digest": "b9c17957192a06b3",
+      "sha256": "f3ce8aa460d7126cc15b080f05bf7277b6bb204b21d257038bb51d37df02504a"
     },
     {
-      "id": "1.92.2-c-assets",
-      "title": "V1.922 · C包：正则精修与 3 核心脚本升级",
-      "summary": "单独正则与脚本包（5 正则＋3 核心脚本）：自动关闭 #14 极类与 [3]清除尝酒、合并 [1]、新增 #18 破折号防增殖；升级悬浮球、出杯 1.8.7（卡CoT跳思考/单U搬运/2档json）与一键新旧缝合（新增整组结构迁移 moves＋选装库多选安装卸载）",
+      "id": "1.93-a-styles",
+      "title": "V1.93 · A包：文风 2.0 全库 34 款升级 ＋ 香气整组后置",
+      "summary": "单独文风包（1 项整组迁移＋40 条）：全 34 款文风（含精译文本）＋香气·起 v2.0＋3 套文风 CoT 全部升级「全正面无数字高拉力＋后置防越权」2.0 范式，并将香气整组搬至「☆强调用户输入」紧下方（保留区间内自建文风）",
       "channel": "beta",
       "targets": [
         "1.92",
-        "1.921"
+        "1.921",
+        "1.922"
       ],
-      "tag": "idx-20261218175450",
-      "file": "patches/1.92.2-c-assets.json",
+      "tag": "idx-20261218184858",
+      "file": "patches/1.93-a-styles.json",
+      "date": "2026-12-18",
+      "counts": {
+        "moves": 1,
+        "prompts": 40,
+        "regex": 0,
+        "scripts": 0
+      },
+      "hasScripts": false,
+      "digest": "cc17beaa76774020",
+      "sha256": "0bfcf4f4ada0418032f1440f4c3de0c4cc0107c5da14a425522bc28aa7653b97"
+    },
+    {
+      "id": "1.93-b-entries",
+      "title": "V1.93 · B包：CoT 尝酒编号/夜色接线/原生轨测试标 ＋ 叙事净化 ＋ 强制爱",
+      "summary": "单独核心条目包（21 条）：修复开夜色套餐漏读夜色cot（独立<夜色思考>＋夜色总cot硬槽位）、尝酒·八股升级每4~5段[八股1..N]＋三轨起笔恢复MUST emit、原生思维链更名标明「测试中」、强制爱6处让位＋常开锋芒全域清零、骰子重构与句法净化/分线终稿",
+      "channel": "beta",
+      "targets": [
+        "1.92",
+        "1.921",
+        "1.922"
+      ],
+      "tag": "idx-20261218184858",
+      "file": "patches/1.93-b-entries.json",
+      "date": "2026-12-18",
+      "counts": {
+        "prompts": 21,
+        "regex": 0,
+        "scripts": 0
+      },
+      "hasScripts": false,
+      "digest": "4fac0adf8339c7d3",
+      "sha256": "c87a3a50439d2c841f7faf8e6203f8c13d364555ecafce7b3fe210393207c599"
+    },
+    {
+      "id": "1.93-c-assets",
+      "title": "V1.93 · C包：正则精修与 3 核心脚本最新版",
+      "summary": "单独正则与核心脚本包（5 正则＋3 核心脚本）：停用 #14 极类与 [3]清除尝酒、合并 [1]、新增 #18 破折号防增殖；升级悬浮球（兼容原生思维链改名＋按预设真实顺序排分组）、出杯 1.8.7（卡CoT跳思考/单U搬运/2档json）与一键新旧缝合（支持整组结构迁移 moves）",
+      "channel": "beta",
+      "targets": [
+        "1.92",
+        "1.921",
+        "1.922"
+      ],
+      "tag": "idx-20261218184858",
+      "file": "patches/1.93-c-assets.json",
       "date": "2026-12-18",
       "counts": {
         "prompts": 0,
@@ -42,50 +90,8 @@
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "3f4ca29a7906fb2e",
-      "sha256": "7902c64fa0309908df32ed3c48fed4708808d4b76d62d191fcdff17f2fd18b0f"
-    },
-    {
-      "id": "1.92.2-a-styles",
-      "title": "V1.922 · A包：文风扩充与全库去文言虚词",
-      "summary": "单独文风包（25 条）：新增第 34 款「香气·精译文本」、精修西幻远旅/苦杏仁/金鱼灯/游光意识、20 款非古风文风＋自适配 CoT 无损去文言虚词、同步文风菜单与柜台（33→34）",
-      "channel": "beta",
-      "targets": [
-        "1.92",
-        "1.921"
-      ],
-      "tag": "idx-20261217152225",
-      "file": "patches/1.92.2-a-styles.json",
-      "date": "2026-12-17",
-      "counts": {
-        "prompts": 25,
-        "regex": 0,
-        "scripts": 0
-      },
-      "hasScripts": false,
-      "digest": "7e23c25c0a4ab92a",
-      "sha256": "1679cd1cebdbacd8d24d6ceaa85f12c1c736ea1ec6492099d8accdff9920931e"
-    },
-    {
-      "id": "1.92.2-b-entries",
-      "title": "V1.922 · B包：CoT 尝酒防静默与叙事净化瘦身终稿",
-      "summary": "单独核心条目包（14 条，净省 -1,060 字）：[CoT-03/04] 10 条（破解「尝酒·八股」静默＋斩断草稿传染＋重构「🎲骰子·打破套路」解绑B/C/D线人设越权与7+2可弃用微杠杆）；[叙事-03] 4 条句法净化与三套分线双镜终稿",
-      "channel": "beta",
-      "targets": [
-        "1.92",
-        "1.921"
-      ],
-      "tag": "idx-20261217154514",
-      "file": "patches/1.92.2-b-entries.json",
-      "date": "2026-12-17",
-      "counts": {
-        "prompts": 14,
-        "regex": 0,
-        "scripts": 0
-      },
-      "hasScripts": false,
-      "digest": "457c1580044db978",
-      "sha256": "f35928fab0dff56e3c4405ed59fbfd29184f0c162996f950e22e1069b39eb248"
+      "digest": "d709314bd6ff6169",
+      "sha256": "6010e216152092c852f03f42f4411e63acbbc9d8617b01b32b927c6177c56ff8"
     },
     {
       "id": "1.92.1",
