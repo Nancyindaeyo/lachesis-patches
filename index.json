@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-18T18:48:58.102Z",
+  "updatedAt": "2026-12-18T18:56:23.084Z",
   "patches": [
     {
       "id": "1.93",
@@ -13,7 +13,7 @@
         "1.921",
         "1.922"
       ],
-      "tag": "idx-20261218184858",
+      "tag": "idx-20261218185623",
       "file": "patches/1.93.json",
       "date": "2026-12-18",
       "counts": {
@@ -23,8 +23,8 @@
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "b9c17957192a06b3",
-      "sha256": "f3ce8aa460d7126cc15b080f05bf7277b6bb204b21d257038bb51d37df02504a"
+      "digest": "dd66a0200fd6ef8c",
+      "sha256": "31f600e82731cc1eae99113a0a9b12cf167f9757c1385dc16b5608ebe57b7e32"
     },
     {
       "id": "1.93-a-styles",
@@ -36,7 +36,7 @@
         "1.921",
         "1.922"
       ],
-      "tag": "idx-20261218184858",
+      "tag": "idx-20261218185623",
       "file": "patches/1.93-a-styles.json",
       "date": "2026-12-18",
       "counts": {
@@ -46,8 +46,8 @@
         "scripts": 0
       },
       "hasScripts": false,
-      "digest": "cc17beaa76774020",
-      "sha256": "0bfcf4f4ada0418032f1440f4c3de0c4cc0107c5da14a425522bc28aa7653b97"
+      "digest": "d82f51a75059d28f",
+      "sha256": "3fc139fd454e7ad819dd4cae6673580648d93645d87fc6728df1b7cd6df8a8e5"
     },
     {
       "id": "1.93-b-entries",
@@ -59,7 +59,7 @@
         "1.921",
         "1.922"
       ],
-      "tag": "idx-20261218184858",
+      "tag": "idx-20261218185623",
       "file": "patches/1.93-b-entries.json",
       "date": "2026-12-18",
       "counts": {
@@ -81,7 +81,7 @@
         "1.921",
         "1.922"
       ],
-      "tag": "idx-20261218184858",
+      "tag": "idx-20261218185623",
       "file": "patches/1.93-c-assets.json",
       "date": "2026-12-18",
       "counts": {
@@ -90,8 +90,8 @@
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "d709314bd6ff6169",
-      "sha256": "6010e216152092c852f03f42f4411e63acbbc9d8617b01b32b927c6177c56ff8"
+      "digest": "98bc3e1365269305",
+      "sha256": "322093b65c3d14ebb6814d1dc8b55a98ebae5bb9a02f0ae7a7d2119c9316419f"
     },
     {
       "id": "1.92.1",
