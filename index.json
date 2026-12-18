@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-18T11:18:16.038Z",
+  "updatedAt": "2026-12-18T13:19:18.419Z",
   "patches": [
     {
       "id": "1.92.2",
@@ -12,17 +12,17 @@
         "1.92",
         "1.921"
       ],
-      "tag": "idx-20261217155856",
+      "tag": "idx-20261218131918",
       "file": "patches/1.92.2.json",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "counts": {
         "prompts": 39,
         "regex": 5,
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "ae9db2a969d35795",
-      "sha256": "c735f16153169bbf97d52cc7ea7690704688d52155c4b4081b184bff066a52a4"
+      "digest": "8e71fb0de8a53abb",
+      "sha256": "941a5dd93c89b183a3d424a23fd0dd59836ba17a4f23ea634506adcd3c4094f1"
     },
     {
       "id": "1.92.2-c-assets",
@@ -33,17 +33,17 @@
         "1.92",
         "1.921"
       ],
-      "tag": "idx-20261217155856",
+      "tag": "idx-20261218131918",
       "file": "patches/1.92.2-c-assets.json",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "counts": {
         "prompts": 0,
         "regex": 5,
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "cd985184586eea46",
-      "sha256": "89725d5b6d6d2cc0cb7bded3098e793509d437790b607c12a9d46ae25f769ad0"
+      "digest": "636a5170ad3abbf8",
+      "sha256": "bfa6c4a4a23392541bd2f68aa8d35c1dcc69009dd362dbc57d10932c5b74f0c2"
     },
     {
       "id": "1.92.2-a-styles",
@@ -175,15 +175,15 @@
       "name": "拉刻西斯-滤味工坊",
       "label": "滤味工坊",
       "summary": "免正则去八股、语域净化、单处精准撤回、跨楼复读防线与 AI 润色诊改台。",
-      "version": "2.4.3",
+      "version": "2.4.4",
       "channel": "stable",
-      "tag": "idx-20261218111816",
+      "tag": "idx-20261218131918",
       "file": "addons/flavor.json",
-      "sizeKB": 290.8,
+      "sizeKB": 308.5,
       "date": "2026-12-18",
-      "toHash": "fe10dbc5feed1253",
-      "digest": "f912ce8061fb0f10",
-      "sha256": "09e68141699b90e71faf4cffad97c52efad9eb3c8d4dfe66d9639cfb34a40f23"
+      "toHash": "e475d81b4e4359eb",
+      "digest": "9455705a9c72f5d2",
+      "sha256": "3bba6a32b037c926e64b7e0d106c46a161139b9225c05e0a4871d031ae00403f"
     },
     {
       "key": "barcot",
