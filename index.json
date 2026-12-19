@@ -1,49 +1,29 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-19T04:15:50.363Z",
+  "updatedAt": "2026-12-19T04:29:39.352Z",
   "patches": [
     {
-      "id": "1.93",
-      "title": "V1.93 整合大包",
-      "summary": "含香气整组位置调整、34 款文风与文风 CoT、核心条目、内置正则与 3 个核心脚本（已含下方 A+B+C，选此包无需再打分包）。",
+      "id": "1.93-c-assets",
+      "title": "V1.93 · C包：正则与 3 核心脚本",
+      "summary": "含 5 条内置正则与悬浮球、出杯 1.8.7、一键新旧缝合 3 个核心脚本。",
       "channel": "stable",
       "targets": [
         "1.92"
       ],
-      "tag": "idx-20261219035355",
-      "file": "patches/1.93.json",
+      "tag": {
+        "pruneBeta": true
+      },
+      "file": "d:/tavern_helper_template-main/拉刻西斯预设工作流/09_在线补丁仓库/patches/1.93-c-assets.json",
       "date": "2026-12-19",
       "counts": {
-        "moves": 1,
-        "prompts": 64,
+        "prompts": 0,
         "regex": 5,
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "9587bb2b33fdeb63",
-      "sha256": "d972a3cea23dfba6ef0b8f0801da640ceeff7c5bdf3389ed36c66f906c950ff1"
-    },
-    {
-      "id": "1.93-a-styles",
-      "title": "V1.93 · A包：文风与香气位置",
-      "summary": "含香气整组位置调整、全部 34 款文风、香气·起、3 套文风 CoT、文风菜单与柜台说明。",
-      "channel": "stable",
-      "targets": [
-        "1.92"
-      ],
-      "tag": "idx-20261219035355",
-      "file": "patches/1.93-a-styles.json",
-      "date": "2026-12-19",
-      "counts": {
-        "moves": 1,
-        "prompts": 40,
-        "regex": 0,
-        "scripts": 0
-      },
-      "hasScripts": false,
-      "digest": "781b5fc3487e8aad",
-      "sha256": "18b952fdbdfad3515cc70d58edc3163248cf41a3ddf680d0f91e78e8f3a2d598"
+      "digest": "545fb85af199a50e",
+      "sha256": "fd8beac047f79b992fd66d18e1edd7ce2115f932e141bf6b11462efd4c72331a"
     },
     {
       "id": "1.93-b-entries",
@@ -53,8 +33,10 @@
       "targets": [
         "1.92"
       ],
-      "tag": "idx-20261219035355",
-      "file": "patches/1.93-b-entries.json",
+      "tag": {
+        "pruneBeta": true
+      },
+      "file": "d:/tavern_helper_template-main/拉刻西斯预设工作流/09_在线补丁仓库/patches/1.93-b-entries.json",
       "date": "2026-12-19",
       "counts": {
         "prompts": 24,
@@ -62,28 +44,54 @@
         "scripts": 0
       },
       "hasScripts": false,
-      "digest": "f3ca7b71cc1a5453",
-      "sha256": "3bafcc580a236a4299afc7394ab0bac8bc1783b0bd3352f3b9b84f90c100b594"
+      "digest": "384a982709ddc211",
+      "sha256": "fd8beac047f79b992fd66d18e1edd7ce2115f932e141bf6b11462efd4c72331a"
     },
     {
-      "id": "1.93-c-assets",
-      "title": "V1.93 · C包：正则与 3 核心脚本",
-      "summary": "含 5 条内置正则与悬浮球、出杯 1.8.7、一键新旧缝合 3 个核心脚本。",
+      "id": "1.93-a-styles",
+      "title": "V1.93 · A包：文风与香气位置",
+      "summary": "含香气整组位置调整、全部 34 款文风、香气·起、3 套文风 CoT、文风菜单与柜台说明。",
       "channel": "stable",
       "targets": [
         "1.92"
       ],
-      "tag": "idx-20261219035355",
-      "file": "patches/1.93-c-assets.json",
+      "tag": {
+        "pruneBeta": true
+      },
+      "file": "d:/tavern_helper_template-main/拉刻西斯预设工作流/09_在线补丁仓库/patches/1.93-a-styles.json",
       "date": "2026-12-19",
       "counts": {
-        "prompts": 0,
+        "moves": 1,
+        "prompts": 40,
+        "regex": 0,
+        "scripts": 0
+      },
+      "hasScripts": false,
+      "digest": "ad044b3cd0eacff0",
+      "sha256": "fd8beac047f79b992fd66d18e1edd7ce2115f932e141bf6b11462efd4c72331a"
+    },
+    {
+      "id": "1.93",
+      "title": "V1.93 整合大包",
+      "summary": "含香气整组位置调整、34 款文风与文风 CoT、核心条目、内置正则与 3 个核心脚本（已含下方 A+B+C，选此包无需再打分包）。",
+      "channel": "stable",
+      "targets": [
+        "1.92"
+      ],
+      "tag": {
+        "pruneBeta": true
+      },
+      "file": "d:/tavern_helper_template-main/拉刻西斯预设工作流/09_在线补丁仓库/patches/1.93.json",
+      "date": "2026-12-19",
+      "counts": {
+        "moves": 1,
+        "prompts": 64,
         "regex": 5,
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "955d1f3031eccba4",
-      "sha256": "472a43b83164dc1644de0c36a618f3322aec2c3afd84ce329020fb3b88360f65"
+      "digest": "5bdd2008001a1ec6",
+      "sha256": "fd8beac047f79b992fd66d18e1edd7ce2115f932e141bf6b11462efd4c72331a"
     }
   ],
   "addons": [
