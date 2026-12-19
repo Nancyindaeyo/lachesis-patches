@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-19T10:04:30.639Z",
+  "updatedAt": "2026-12-19T10:28:33.164Z",
   "patches": [
     {
       "id": "1.93",
@@ -9,20 +9,21 @@
       "summary": "含香气整组位置调整、34 款文风与文风 CoT、核心条目、内置正则与 3 个核心脚本（已含下方 A+B+C，选此包无需再打分包）。",
       "channel": "stable",
       "targets": [
-        "1.92"
+        "1.92",
+        "1.93"
       ],
-      "tag": "idx-20261219054213",
+      "tag": "idx-20261219102833",
       "file": "patches/1.93.json",
       "date": "2026-12-19",
       "counts": {
         "moves": 1,
-        "prompts": 64,
+        "prompts": 67,
         "regex": 5,
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "5bdd2008001a1ec6",
-      "sha256": "cd9839e3c711e2d64ebf79e0f8361d7ae7f2891f49ee5247a81f12bd38cb1870"
+      "digest": "cfa3a8459bdb5ea5",
+      "sha256": "cc59aaded4ce68d8efb9b7793d3bd3542f4ae34140e0cd8e3bf203f44e4de369"
     },
     {
       "id": "1.93-a-styles",
@@ -30,9 +31,10 @@
       "summary": "含香气整组位置调整、全部 34 款文风、香气·起、3 套文风 CoT、文风菜单与柜台说明。",
       "channel": "stable",
       "targets": [
-        "1.92"
+        "1.92",
+        "1.93"
       ],
-      "tag": "idx-20261219054213",
+      "tag": "idx-20261219102833",
       "file": "patches/1.93-a-styles.json",
       "date": "2026-12-19",
       "counts": {
@@ -42,28 +44,29 @@
         "scripts": 0
       },
       "hasScripts": false,
-      "digest": "ad044b3cd0eacff0",
-      "sha256": "4fbb811f16db224547a44d845c5c58dfc24414b656aec8c580429b7671793425"
+      "digest": "a4a9585d878577b9",
+      "sha256": "ce1a0d7e547d3e8aa0639a63fec1369910feb32f52d6e2234456025891edc19b"
     },
     {
       "id": "1.93-b-entries",
       "title": "V1.93 · B包：核心条目",
-      "summary": "含 CoT 调配、尝酒、起笔、夜色套餐、清零、强制爱、金酒、果露、月桂、杯盏、青柠片、骰子、句法净化与三套分线。",
+      "summary": "含 CoT 调配、尝酒、起笔、夜色套餐、清零、强制爱、跌宕、味美思、糖渍、金酒、果露、月桂、杯盏、青柠片、骰子、句法净化与三套分线。",
       "channel": "stable",
       "targets": [
-        "1.92"
+        "1.92",
+        "1.93"
       ],
-      "tag": "idx-20261219054213",
+      "tag": "idx-20261219102833",
       "file": "patches/1.93-b-entries.json",
       "date": "2026-12-19",
       "counts": {
-        "prompts": 24,
+        "prompts": 27,
         "regex": 0,
         "scripts": 0
       },
       "hasScripts": false,
-      "digest": "384a982709ddc211",
-      "sha256": "5b9f51f49370cd8feee7ffb0a09aacae99bd918478bef2a081e5641618dc1e64"
+      "digest": "8d03dc51dcb47fcd",
+      "sha256": "fad46422b401d51bcbe7347ca0ef07695ca713e20bb81af4c3460d7241a47975"
     },
     {
       "id": "1.93-c-assets",
@@ -71,9 +74,10 @@
       "summary": "含 5 条内置正则与悬浮球、出杯 1.8.7、一键新旧缝合 3 个核心脚本。",
       "channel": "stable",
       "targets": [
-        "1.92"
+        "1.92",
+        "1.93"
       ],
-      "tag": "idx-20261219054213",
+      "tag": "idx-20261219102833",
       "file": "patches/1.93-c-assets.json",
       "date": "2026-12-19",
       "counts": {
@@ -82,8 +86,8 @@
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "545fb85af199a50e",
-      "sha256": "19e1ebccfd3e65eea6b11c7f87591d2ceeb2912d63afaeb9a02944da3b3a7872"
+      "digest": "f6ec9dac61f16320",
+      "sha256": "97d575e386b6d70af02d09a9364c0c6055d92c6f1cec4f22250e489a208f4e4c"
     }
   ],
   "addons": [
