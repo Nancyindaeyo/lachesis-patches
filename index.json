@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-19T05:39:45.818Z",
+  "updatedAt": "2026-12-19T05:42:13.291Z",
   "patches": [
     {
       "id": "1.93",
@@ -11,7 +11,7 @@
       "targets": [
         "1.92"
       ],
-      "tag": "idx-20261219053945",
+      "tag": "idx-20261219054213",
       "file": "patches/1.93.json",
       "date": "2026-12-19",
       "counts": {
@@ -32,7 +32,7 @@
       "targets": [
         "1.92"
       ],
-      "tag": "idx-20261219053945",
+      "tag": "idx-20261219054213",
       "file": "patches/1.93-a-styles.json",
       "date": "2026-12-19",
       "counts": {
@@ -53,7 +53,7 @@
       "targets": [
         "1.92"
       ],
-      "tag": "idx-20261219053945",
+      "tag": "idx-20261219054213",
       "file": "patches/1.93-b-entries.json",
       "date": "2026-12-19",
       "counts": {
@@ -73,7 +73,7 @@
       "targets": [
         "1.92"
       ],
-      "tag": "idx-20261219053945",
+      "tag": "idx-20261219054213",
       "file": "patches/1.93-c-assets.json",
       "date": "2026-12-19",
       "counts": {
@@ -118,13 +118,13 @@
       "summary": "免正则去八股、语域净化、单处精准撤回、跨楼复读防线与 AI 润色诊改台。",
       "version": "2.4.9",
       "channel": "stable",
-      "tag": "idx-20261219041550",
+      "tag": "idx-20261219054213",
       "file": "addons/flavor.json",
       "sizeKB": 351.9,
       "date": "2026-12-19",
-      "toHash": "62a662b00221f614",
-      "digest": "40b42d1a7f28f7e4",
-      "sha256": "43e4957319ce651b1115fe30d3514f8fe57eb352cdd49d8456669d845c39f096"
+      "toHash": "84d60d2c768a30e6",
+      "digest": "aad87bd60d6e6000",
+      "sha256": "a2b296b1e84bfa55aeec10b09f57b3f001d770a7b889f9ee9d39143b1ac3c6f2"
     },
     {
       "key": "barcot",

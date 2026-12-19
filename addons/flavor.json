@@ -18,7 +18,7 @@
       "matchNames": [
         "拉刻西斯-滤味工坊"
       ],
-      "toHash": "62a662b00221f614",
+      "toHash": "84d60d2c768a30e6",
       "item": {
         "type": "script",
         "enabled": true,
@@ -42,5 +42,5 @@
       "reason": "安装 / 更新选装工具「滤味工坊」（v2.4.9，约 351.9 KB）"
     }
   ],
-  "digest": "40b42d1a7f28f7e4"
+  "digest": "aad87bd60d6e6000"
 }
