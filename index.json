@@ -1,75 +1,8 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-19T04:29:39.352Z",
+  "updatedAt": "2026-12-19T05:39:45.818Z",
   "patches": [
-    {
-      "id": "1.93-c-assets",
-      "title": "V1.93 · C包：正则与 3 核心脚本",
-      "summary": "含 5 条内置正则与悬浮球、出杯 1.8.7、一键新旧缝合 3 个核心脚本。",
-      "channel": "stable",
-      "targets": [
-        "1.92"
-      ],
-      "tag": {
-        "pruneBeta": true
-      },
-      "file": "d:/tavern_helper_template-main/拉刻西斯预设工作流/09_在线补丁仓库/patches/1.93-c-assets.json",
-      "date": "2026-12-19",
-      "counts": {
-        "prompts": 0,
-        "regex": 5,
-        "scripts": 3
-      },
-      "hasScripts": true,
-      "digest": "545fb85af199a50e",
-      "sha256": "fd8beac047f79b992fd66d18e1edd7ce2115f932e141bf6b11462efd4c72331a"
-    },
-    {
-      "id": "1.93-b-entries",
-      "title": "V1.93 · B包：核心条目",
-      "summary": "含 CoT 调配、尝酒、起笔、夜色套餐、清零、强制爱、金酒、果露、月桂、杯盏、青柠片、骰子、句法净化与三套分线。",
-      "channel": "stable",
-      "targets": [
-        "1.92"
-      ],
-      "tag": {
-        "pruneBeta": true
-      },
-      "file": "d:/tavern_helper_template-main/拉刻西斯预设工作流/09_在线补丁仓库/patches/1.93-b-entries.json",
-      "date": "2026-12-19",
-      "counts": {
-        "prompts": 24,
-        "regex": 0,
-        "scripts": 0
-      },
-      "hasScripts": false,
-      "digest": "384a982709ddc211",
-      "sha256": "fd8beac047f79b992fd66d18e1edd7ce2115f932e141bf6b11462efd4c72331a"
-    },
-    {
-      "id": "1.93-a-styles",
-      "title": "V1.93 · A包：文风与香气位置",
-      "summary": "含香气整组位置调整、全部 34 款文风、香气·起、3 套文风 CoT、文风菜单与柜台说明。",
-      "channel": "stable",
-      "targets": [
-        "1.92"
-      ],
-      "tag": {
-        "pruneBeta": true
-      },
-      "file": "d:/tavern_helper_template-main/拉刻西斯预设工作流/09_在线补丁仓库/patches/1.93-a-styles.json",
-      "date": "2026-12-19",
-      "counts": {
-        "moves": 1,
-        "prompts": 40,
-        "regex": 0,
-        "scripts": 0
-      },
-      "hasScripts": false,
-      "digest": "ad044b3cd0eacff0",
-      "sha256": "fd8beac047f79b992fd66d18e1edd7ce2115f932e141bf6b11462efd4c72331a"
-    },
     {
       "id": "1.93",
       "title": "V1.93 整合大包",
@@ -78,10 +11,8 @@
       "targets": [
         "1.92"
       ],
-      "tag": {
-        "pruneBeta": true
-      },
-      "file": "d:/tavern_helper_template-main/拉刻西斯预设工作流/09_在线补丁仓库/patches/1.93.json",
+      "tag": "idx-20261219053945",
+      "file": "patches/1.93.json",
       "date": "2026-12-19",
       "counts": {
         "moves": 1,
@@ -91,7 +22,68 @@
       },
       "hasScripts": true,
       "digest": "5bdd2008001a1ec6",
-      "sha256": "fd8beac047f79b992fd66d18e1edd7ce2115f932e141bf6b11462efd4c72331a"
+      "sha256": "cd9839e3c711e2d64ebf79e0f8361d7ae7f2891f49ee5247a81f12bd38cb1870"
+    },
+    {
+      "id": "1.93-a-styles",
+      "title": "V1.93 · A包：文风与香气位置",
+      "summary": "含香气整组位置调整、全部 34 款文风、香气·起、3 套文风 CoT、文风菜单与柜台说明。",
+      "channel": "stable",
+      "targets": [
+        "1.92"
+      ],
+      "tag": "idx-20261219053945",
+      "file": "patches/1.93-a-styles.json",
+      "date": "2026-12-19",
+      "counts": {
+        "moves": 1,
+        "prompts": 40,
+        "regex": 0,
+        "scripts": 0
+      },
+      "hasScripts": false,
+      "digest": "ad044b3cd0eacff0",
+      "sha256": "4fbb811f16db224547a44d845c5c58dfc24414b656aec8c580429b7671793425"
+    },
+    {
+      "id": "1.93-b-entries",
+      "title": "V1.93 · B包：核心条目",
+      "summary": "含 CoT 调配、尝酒、起笔、夜色套餐、清零、强制爱、金酒、果露、月桂、杯盏、青柠片、骰子、句法净化与三套分线。",
+      "channel": "stable",
+      "targets": [
+        "1.92"
+      ],
+      "tag": "idx-20261219053945",
+      "file": "patches/1.93-b-entries.json",
+      "date": "2026-12-19",
+      "counts": {
+        "prompts": 24,
+        "regex": 0,
+        "scripts": 0
+      },
+      "hasScripts": false,
+      "digest": "384a982709ddc211",
+      "sha256": "5b9f51f49370cd8feee7ffb0a09aacae99bd918478bef2a081e5641618dc1e64"
+    },
+    {
+      "id": "1.93-c-assets",
+      "title": "V1.93 · C包：正则与 3 核心脚本",
+      "summary": "含 5 条内置正则与悬浮球、出杯 1.8.7、一键新旧缝合 3 个核心脚本。",
+      "channel": "stable",
+      "targets": [
+        "1.92"
+      ],
+      "tag": "idx-20261219053945",
+      "file": "patches/1.93-c-assets.json",
+      "date": "2026-12-19",
+      "counts": {
+        "prompts": 0,
+        "regex": 5,
+        "scripts": 3
+      },
+      "hasScripts": true,
+      "digest": "545fb85af199a50e",
+      "sha256": "19e1ebccfd3e65eea6b11c7f87591d2ceeb2912d63afaeb9a02944da3b3a7872"
     }
   ],
   "addons": [
