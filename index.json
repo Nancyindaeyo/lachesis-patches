@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-19T02:24:14.920Z",
+  "updatedAt": "2026-12-19T02:31:56.074Z",
   "patches": [
     {
       "id": "1.93",
@@ -13,9 +13,9 @@
         "1.921",
         "1.922"
       ],
-      "tag": "idx-20261218190423",
+      "tag": "idx-20261219023156",
       "file": "patches/1.93.json",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "counts": {
         "moves": 1,
         "prompts": 61,
@@ -23,8 +23,8 @@
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "cc7ba2a106548a39",
-      "sha256": "32e29a1fabe930d9ca501894cc2ea37d56fc5f9055432922618b43904cd6ce9e"
+      "digest": "8c0862ec5cf2c7f8",
+      "sha256": "17f4b85cb1903482eb994250b588f896396fa626fa03e98c2e2722c3701c76a9"
     },
     {
       "id": "1.93-a-styles",
@@ -74,24 +74,24 @@
     {
       "id": "1.93-c-assets",
       "title": "V1.93 · C包：正则精修与 3 核心脚本最新版",
-      "summary": "单独正则与核心脚本包（5 正则＋3 核心脚本）：停用 #14 极类与 [3]清除尝酒、合并 [1]、新增 #18 破折号防增殖；升级悬浮球（兼容原生思维链改名＋按预设真实顺序排分组）、出杯 1.8.7（卡CoT跳思考/单U搬运/2档json）与一键新旧缝合（支持整组结构迁移 moves）",
+      "summary": "单独正则与核心脚本包（5 正则＋3 核心脚本）：停用 #14 极类与 [3]清除尝酒、合并 [1]、新增 #18 破折号防增殖；升级悬浮球（兼容原生思维链改名＋按预设真实顺序排分组）、出杯 1.8.7（卡CoT跳思考/单U用/2档json/精简去524重试）与一键新旧缝合（支持整组结构迁移 moves）",
       "channel": "beta",
       "targets": [
         "1.92",
         "1.921",
         "1.922"
       ],
-      "tag": "idx-20261218190423",
+      "tag": "idx-20261219023156",
       "file": "patches/1.93-c-assets.json",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "counts": {
         "prompts": 0,
         "regex": 5,
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "87a5c7c25c5b5700",
-      "sha256": "6ee80066b6022113453e035a3236e3fcd98ae078f33dd9d11014cadf9c3e1e40"
+      "digest": "c2e840477cdb9659",
+      "sha256": "d7ef078fdecd7f1589552686a87327f874720cdd7fa52f3126707a3ee06c130a"
     },
     {
       "id": "1.92.1",
