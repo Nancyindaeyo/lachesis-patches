@@ -1,17 +1,17 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-19T02:41:00.542Z",
+  "updatedAt": "2026-12-19T02:52:15.874Z",
   "patches": [
     {
       "id": "1.93",
       "title": "V1.93 整合大包",
-      "summary": "含香气整组位置调整、34 款文风与文风 CoT、核心条目（CoT/尝酒/起笔/夜色/强制爱/净化/分线/骰子）、内置正则与 3 个核心脚本（已含下方 A+B+C，选此包无需再打分包）。",
+      "summary": "含香气整组位置调整、34 款文风与文风 CoT、核心条目、内置正则与 3 个核心脚本（已含下方 A+B+C，选此包无需再打分包）。",
       "channel": "stable",
       "targets": [
         "1.92"
       ],
-      "tag": "idx-20261219024100",
+      "tag": "idx-20261219025215",
       "file": "patches/1.93.json",
       "date": "2026-12-19",
       "counts": {
@@ -21,8 +21,8 @@
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "872246464be80e3a",
-      "sha256": "3dd5e10e31b9e2b14eff8468d60c333aeca748b6829467dec04fe5b530d14124"
+      "digest": "a971ff35e407d22f",
+      "sha256": "6cded2c049747e41ae0025abcaa4c7d81fa0add50e007c76e768e0cb500f8913"
     },
     {
       "id": "1.93-a-styles",
@@ -32,7 +32,7 @@
       "targets": [
         "1.92"
       ],
-      "tag": "idx-20261219024100",
+      "tag": "idx-20261219025215",
       "file": "patches/1.93-a-styles.json",
       "date": "2026-12-19",
       "counts": {
@@ -42,8 +42,8 @@
         "scripts": 0
       },
       "hasScripts": false,
-      "digest": "d82f51a75059d28f",
-      "sha256": "1d987927c025830267ac2ad6ee901a35a44051d316604a940162aa882942bb85"
+      "digest": "3c3b277ae9f32408",
+      "sha256": "5407e24a05a99c5cfbe708e214bb00b5084b7f09555464ca29ffb6d26ca42df8"
     },
     {
       "id": "1.93-b-entries",
@@ -53,7 +53,7 @@
       "targets": [
         "1.92"
       ],
-      "tag": "idx-20261219024100",
+      "tag": "idx-20261219025215",
       "file": "patches/1.93-b-entries.json",
       "date": "2026-12-19",
       "counts": {
@@ -62,8 +62,8 @@
         "scripts": 0
       },
       "hasScripts": false,
-      "digest": "683b05c6937a8cf4",
-      "sha256": "31107c6d555e2b06a086104a5ecca7822d7e9b41c5f320c958ee0412ece1c280"
+      "digest": "59d1b3c25b3353c2",
+      "sha256": "b4cd56fd6eff2b82672b4ab388c6b75efeead85e5f2a0b88a453d3a31d145d46"
     },
     {
       "id": "1.93-c-assets",
@@ -73,7 +73,7 @@
       "targets": [
         "1.92"
       ],
-      "tag": "idx-20261219024100",
+      "tag": "idx-20261219025215",
       "file": "patches/1.93-c-assets.json",
       "date": "2026-12-19",
       "counts": {
@@ -82,8 +82,8 @@
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "0ea04a1a23f65190",
-      "sha256": "e517642add401759e953fc1e53d92d35235e1b4e472063768fa65f99d1ab9145"
+      "digest": "0ef22d446be3efac",
+      "sha256": "cef19dae8bf4e1b126e5122e79062612788def3ddf515e1c5e65359c5bcedbcf"
     }
   ],
   "addons": [
