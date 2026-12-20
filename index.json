@@ -1,29 +1,8 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-20T06:20:32.487Z",
+  "updatedAt": "2026-12-20T06:25:24.927Z",
   "patches": [
-    {
-      "id": "1.93-c-assets",
-      "title": "V1.93 · C包：正则与 4 核心脚本",
-      "summary": "含 5 条内置正则与悬浮球、双语对白 1.5.5、出杯 1.8.8、一键新旧缝合 4 个核心脚本。",
-      "channel": "stable",
-      "targets": [
-        "1.92",
-        "1.93"
-      ],
-      "tag": "idx-20261220062130",
-      "file": "patches/1.93-c-assets.json",
-      "date": "2026-12-20",
-      "counts": {
-        "prompts": 0,
-        "regex": 5,
-        "scripts": 4
-      },
-      "hasScripts": true,
-      "digest": "b4761f1a1ec6901c",
-      "sha256": "6c5415f87b0b091188607b8e65db46a13f33da2c65e00c9f9671275184f8a36b"
-    },
     {
       "id": "1.93",
       "title": "V1.93 整合大包",
@@ -33,18 +12,18 @@
         "1.92",
         "1.93"
       ],
-      "tag": "idx-20261220062130",
+      "tag": "idx-20261220062524",
       "file": "patches/1.93.json",
       "date": "2026-12-20",
       "counts": {
         "moves": 1,
-        "prompts": 67,
+        "prompts": 68,
         "regex": 5,
         "scripts": 4
       },
       "hasScripts": true,
-      "digest": "599100c85fc3bb32",
-      "sha256": "80718561ab778ebef3f554233c73d14487597c9dcb7d49906dde4e2192026932"
+      "digest": "4adb548762015b87",
+      "sha256": "0571c253d6e4677062e9da50719fdcced726308f6816943ae3f6946c464fa4a4"
     },
     {
       "id": "1.93-a-styles",
@@ -55,9 +34,9 @@
         "1.92",
         "1.93"
       ],
-      "tag": "idx-20261219102833",
+      "tag": "idx-20261220062524",
       "file": "patches/1.93-a-styles.json",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "counts": {
         "moves": 1,
         "prompts": 40,
@@ -65,29 +44,50 @@
         "scripts": 0
       },
       "hasScripts": false,
-      "digest": "a4a9585d878577b9",
-      "sha256": "ce1a0d7e547d3e8aa0639a63fec1369910feb32f52d6e2234456025891edc19b"
+      "digest": "e4ad99f1a2e7f6e3",
+      "sha256": "056de1d00fd4e3b8e9f53a86a032fa94d12aea63a72dbcd5e51260bcad56e531"
     },
     {
       "id": "1.93-b-entries",
       "title": "V1.93 · B包：核心条目",
-      "summary": "含 CoT 调配、尝酒、起笔、夜色套餐、清零、强制爱、跌宕、味美思、糖渍、金酒、果露、月桂、杯盏、青柠片、骰子、句法净化与三套分线。",
+      "summary": "含 CoT 调配、尝酒、起笔、夜色套餐、清零、强制爱、跌宕、味美思、糖渍、金酒、果露、月桂、杯盏、青柠片、骰子、句法净化、八股正向引导与三套分线。",
       "channel": "stable",
       "targets": [
         "1.92",
         "1.93"
       ],
-      "tag": "idx-20261219102833",
+      "tag": "idx-20261220062524",
       "file": "patches/1.93-b-entries.json",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "counts": {
-        "prompts": 27,
+        "prompts": 28,
         "regex": 0,
         "scripts": 0
       },
       "hasScripts": false,
-      "digest": "8d03dc51dcb47fcd",
-      "sha256": "fad46422b401d51bcbe7347ca0ef07695ca713e20bb81af4c3460d7241a47975"
+      "digest": "dccd5e68cd665100",
+      "sha256": "8dd120a70a60700d828923ed0890b376c9bed4ff343d142446147f51c1c13825"
+    },
+    {
+      "id": "1.93-c-assets",
+      "title": "V1.93 · C包：正则与 4 核心脚本",
+      "summary": "含 5 条内置正则与悬浮球、双语对白 1.5.5、出杯 1.8.8、一键新旧缝合 4 个核心脚本。",
+      "channel": "stable",
+      "targets": [
+        "1.92",
+        "1.93"
+      ],
+      "tag": "idx-20261220062524",
+      "file": "patches/1.93-c-assets.json",
+      "date": "2026-12-20",
+      "counts": {
+        "prompts": 0,
+        "regex": 5,
+        "scripts": 4
+      },
+      "hasScripts": true,
+      "digest": "881fdbafe93afa55",
+      "sha256": "dc1de04a2555d8b6c2ddd7bc6e66bae4e6c06eb6297674b0e31d3777bdf665cc"
     }
   ],
   "addons": [
