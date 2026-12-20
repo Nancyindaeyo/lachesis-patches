@@ -1,29 +1,50 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-20T06:12:42.816Z",
+  "updatedAt": "2026-12-20T06:20:32.487Z",
   "patches": [
     {
-      "id": "1.93",
-      "title": "V1.93 整合大包",
-      "summary": "含香气整组位置调整、34 款文风与文风 CoT、核心条目、内置正则与 3 个核心脚本（已含下方 A+B+C，选此包无需再打分包）。",
+      "id": "1.93-c-assets",
+      "title": "V1.93 · C包：正则与 4 核心脚本",
+      "summary": "含 5 条内置正则与悬浮球、双语对白 1.5.5、出杯 1.8.8、一键新旧缝合 4 个核心脚本。",
       "channel": "stable",
       "targets": [
         "1.92",
         "1.93"
       ],
-      "tag": "idx-20261220060141",
+      "tag": "idx-20261220062130",
+      "file": "patches/1.93-c-assets.json",
+      "date": "2026-12-20",
+      "counts": {
+        "prompts": 0,
+        "regex": 5,
+        "scripts": 4
+      },
+      "hasScripts": true,
+      "digest": "b4761f1a1ec6901c",
+      "sha256": "6c5415f87b0b091188607b8e65db46a13f33da2c65e00c9f9671275184f8a36b"
+    },
+    {
+      "id": "1.93",
+      "title": "V1.93 整合大包",
+      "summary": "含香气整组位置调整、34 款文风与文风 CoT、核心条目、内置正则与 4 个核心脚本（已含下方 A+B+C，选此包无需再打分包）。",
+      "channel": "stable",
+      "targets": [
+        "1.92",
+        "1.93"
+      ],
+      "tag": "idx-20261220062130",
       "file": "patches/1.93.json",
       "date": "2026-12-20",
       "counts": {
         "moves": 1,
         "prompts": 67,
         "regex": 5,
-        "scripts": 3
+        "scripts": 4
       },
       "hasScripts": true,
-      "digest": "73df7a07859c37cd",
-      "sha256": "e11a37cb173d354b83847b3d493c66fad789dafabb863e0a75bf6279c6620514"
+      "digest": "599100c85fc3bb32",
+      "sha256": "80718561ab778ebef3f554233c73d14487597c9dcb7d49906dde4e2192026932"
     },
     {
       "id": "1.93-a-styles",
@@ -67,27 +88,6 @@
       "hasScripts": false,
       "digest": "8d03dc51dcb47fcd",
       "sha256": "fad46422b401d51bcbe7347ca0ef07695ca713e20bb81af4c3460d7241a47975"
-    },
-    {
-      "id": "1.93-c-assets",
-      "title": "V1.93 · C包：正则与 3 核心脚本",
-      "summary": "含 5 条内置正则与悬浮球、出杯 1.8.8、一键新旧缝合 3 个核心脚本。",
-      "channel": "stable",
-      "targets": [
-        "1.92",
-        "1.93"
-      ],
-      "tag": "idx-20261220060141",
-      "file": "patches/1.93-c-assets.json",
-      "date": "2026-12-20",
-      "counts": {
-        "prompts": 0,
-        "regex": 5,
-        "scripts": 3
-      },
-      "hasScripts": true,
-      "digest": "52762a021595a2e0",
-      "sha256": "3bb99c47924c35d89c1f8bc05f4b7d162fad8cb2a1886562110e16619ef838aa"
     }
   ],
   "addons": [
