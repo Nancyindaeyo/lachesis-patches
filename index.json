@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-20T05:51:43.164Z",
+  "updatedAt": "2026-12-20T06:01:41.113Z",
   "patches": [
     {
       "id": "1.93",
@@ -12,9 +12,9 @@
         "1.92",
         "1.93"
       ],
-      "tag": "idx-20261219102833",
+      "tag": "idx-20261220060141",
       "file": "patches/1.93.json",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "counts": {
         "moves": 1,
         "prompts": 67,
@@ -22,8 +22,8 @@
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "cfa3a8459bdb5ea5",
-      "sha256": "cc59aaded4ce68d8efb9b7793d3bd3542f4ae34140e0cd8e3bf203f44e4de369"
+      "digest": "73df7a07859c37cd",
+      "sha256": "e11a37cb173d354b83847b3d493c66fad789dafabb863e0a75bf6279c6620514"
     },
     {
       "id": "1.93-a-styles",
@@ -71,23 +71,23 @@
     {
       "id": "1.93-c-assets",
       "title": "V1.93 · C包：正则与 3 核心脚本",
-      "summary": "含 5 条内置正则与悬浮球、出杯 1.8.7、一键新旧缝合 3 个核心脚本。",
+      "summary": "含 5 条内置正则与悬浮球、出杯 1.8.8、一键新旧缝合 3 个核心脚本。",
       "channel": "stable",
       "targets": [
         "1.92",
         "1.93"
       ],
-      "tag": "idx-20261219102833",
+      "tag": "idx-20261220060141",
       "file": "patches/1.93-c-assets.json",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "counts": {
         "prompts": 0,
         "regex": 5,
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "f6ec9dac61f16320",
-      "sha256": "97d575e386b6d70af02d09a9364c0c6055d92c6f1cec4f22250e489a208f4e4c"
+      "digest": "52762a021595a2e0",
+      "sha256": "3bb99c47924c35d89c1f8bc05f4b7d162fad8cb2a1886562110e16619ef838aa"
     }
   ],
   "addons": [
