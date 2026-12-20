@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-20T06:49:34.954Z",
+  "updatedAt": "2026-12-20T10:52:18.114Z",
   "patches": [
     {
       "id": "1.93",
@@ -12,7 +12,7 @@
         "1.92",
         "1.93"
       ],
-      "tag": "idx-20261220062524",
+      "tag": "idx-20261220105218",
       "file": "patches/1.93.json",
       "date": "2026-12-20",
       "counts": {
@@ -22,8 +22,8 @@
         "scripts": 4
       },
       "hasScripts": true,
-      "digest": "4adb548762015b87",
-      "sha256": "0571c253d6e4677062e9da50719fdcced726308f6816943ae3f6946c464fa4a4"
+      "digest": "a661842286cd57a4",
+      "sha256": "1342452bce33b8d381911bad84c5cc06f455b3e1826dc451fd080b850f45fc00"
     },
     {
       "id": "1.93-a-styles",
@@ -77,7 +77,7 @@
         "1.92",
         "1.93"
       ],
-      "tag": "idx-20261220062524",
+      "tag": "idx-20261220105218",
       "file": "patches/1.93-c-assets.json",
       "date": "2026-12-20",
       "counts": {
@@ -86,8 +86,8 @@
         "scripts": 4
       },
       "hasScripts": true,
-      "digest": "881fdbafe93afa55",
-      "sha256": "dc1de04a2555d8b6c2ddd7bc6e66bae4e6c06eb6297674b0e31d3777bdf665cc"
+      "digest": "67c5964a3a51d74e",
+      "sha256": "58797583596de72939ab8562fef4fa3a76f9940cd820d60079239d0492a1b3f3"
     }
   ],
   "addons": [
@@ -103,13 +103,13 @@
       "summary": "酒签目录、拾句书摘、单章复制与高清 PNG/ZIP/TXT/HTML 导出。",
       "version": "1.93",
       "channel": "stable",
-      "tag": "idx-20261217152225",
+      "tag": "idx-20261220105218",
       "file": "addons/catalog.json",
-      "sizeKB": 241.7,
-      "date": "2026-12-17",
-      "toHash": "ea398e3c8dcc3cf8",
-      "digest": "0521cdf69d548078",
-      "sha256": "7bcfbfacf7c6bbe5d994cc9a0a640eeda70fc65c5d96a45aaefbeee39c8e1ea4"
+      "sizeKB": 181.4,
+      "date": "2026-12-20",
+      "toHash": "a20997604d09841e",
+      "digest": "0688392e2d6319b2",
+      "sha256": "a08a912a0080c45a6f2118a5120f0817f75fb9eb8da1e4a296f3da203428ef16"
     },
     {
       "key": "flavor",
@@ -142,13 +142,13 @@
       "summary": "思维链伴读与调酒交互图鉴脚本。",
       "version": "1.93",
       "channel": "stable",
-      "tag": "idx-20261217152225",
+      "tag": "idx-20261220105218",
       "file": "addons/barcot.json",
-      "sizeKB": 140.3,
-      "date": "2026-12-17",
-      "toHash": "6a9522d3f00e7fbb",
-      "digest": "385a624bf530798b",
-      "sha256": "97e71fcb1358c1ae30dffe283d2cdb48fbc3707f36636d3c4396bd6377a78628"
+      "sizeKB": 140.6,
+      "date": "2026-12-20",
+      "toHash": "63821b61182bdcf5",
+      "digest": "a2811ca48f17154e",
+      "sha256": "b8cfe792b55b265c6ed9202b3b3a8a29612d3f053a19c4a5d0821b51263915c2"
     },
     {
       "key": "cache",
