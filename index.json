@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-20T06:01:41.113Z",
+  "updatedAt": "2026-12-20T06:12:42.816Z",
   "patches": [
     {
       "id": "1.93",
@@ -122,13 +122,13 @@
       "summary": "免正则去八股、语域净化、单处精准撤回、跨楼复读防线与 AI 润色诊改台。",
       "version": "2.4.16",
       "channel": "stable",
-      "tag": "idx-20261220055143",
+      "tag": "idx-20261220061242",
       "file": "addons/flavor.json",
-      "sizeKB": 485.7,
+      "sizeKB": 492.5,
       "date": "2026-12-20",
-      "toHash": "d9becd5410eb9488",
-      "digest": "16a73de8fea90cbc",
-      "sha256": "5bac0e246f35016672c76c8444237974e15c83f42071e77ee0820377e74a57bb"
+      "toHash": "616863b7427fb059",
+      "digest": "6a8ae08674f1992e",
+      "sha256": "4f1eac4797fc22293f5bca76aab11146e1c8509ff5bb7b6a396d42236fb60150"
     },
     {
       "key": "barcot",
