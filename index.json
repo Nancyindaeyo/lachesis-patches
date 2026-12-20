@@ -1,8 +1,28 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-20T10:52:18.114Z",
+  "updatedAt": "2026-12-20T11:02:53.054Z",
   "patches": [
+    {
+      "id": "1.93-1220TEST",
+      "title": "1.93 1220TEST",
+      "summary": "基于 V1.93 自用内测试玩包（12 条）：文风×节奏双轨剪辑牵引（双轨调配＋3 套文风 CoT）、互动边界可证伪自查闸门（白苦精/冰酒/青柠片/玫瑰/青柠皮）与夜色烛火/可可去发X脱敏。",
+      "channel": "beta",
+      "targets": [
+        "1.93"
+      ],
+      "tag": "idx-20261220110253",
+      "file": "patches/1.93-1220TEST.json",
+      "date": "2026-12-20",
+      "counts": {
+        "prompts": 12,
+        "regex": 0,
+        "scripts": 0
+      },
+      "hasScripts": false,
+      "digest": "b5f7a04a88e5778e",
+      "sha256": "b96d0327dec6e1936b714e8c2204b2239debd996cb612936b71db08c3c668923"
+    },
     {
       "id": "1.93",
       "title": "V1.93 整合大包",
