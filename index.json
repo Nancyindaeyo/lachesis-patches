@@ -1,27 +1,27 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-21T12:58:45.552Z",
+  "updatedAt": "2026-12-21T15:43:44.970Z",
   "patches": [
     {
       "id": "1.93-1221TEST",
       "title": "1.93 1221TEST",
-      "summary": "基于 V1.93 叠加 1220TEST 与 12/21 全套新稿的自用内测包（42 条：37 精修＋5 新增）：含文风防 4C 古风外溢/词频净网/文风校准、CoT 剪辑牵引/中性隔离/不停笔检验/新增 4C 思维链控长、破限测试位升级＋4 条原生接单确认阶梯（均默认关）、冰酒四态余波/轻量夜色专属张力、品杯/马天尼/青柠片/整冰/正向引导及小食酒签/布丁/听酒/下一杯异质切口。",
+      "summary": "基于 V1.93 叠加 1220TEST、12/21 全套新稿与 Clarified 精选提纯回流的内测包（70 条：60 精修＋10 新增，常态渲染 -1,303 字）：补零粉红大象防「极/发+adj」构式约束；精选回流 24 条高性价比提纯（含常态顺推防原地扩写、薄冰第二人称修复、5 条尝酒与双起笔）；头尾测试位换装 Clarified 稳妥保厚版；新增 5 条默认关可选项（🎬慢镜、🔒硬隔离、🕯️升温、头尾极简瘦身破限）。",
       "channel": "beta",
       "targets": [
         "1.93"
       ],
-      "tag": "idx-20261221125845",
+      "tag": "idx-20261221154344",
       "file": "patches/1.93-1221TEST.json",
       "date": "2026-12-21",
       "counts": {
-        "prompts": 42,
+        "prompts": 70,
         "regex": 0,
         "scripts": 0
       },
       "hasScripts": false,
-      "digest": "4aaef241df18081d",
-      "sha256": "555a0c3b1ffdce20bbfb35bd137c703972d4c82ece187d66acf6b5859a5c8751"
+      "digest": "a94aeee12714c341",
+      "sha256": "fc33dc10bd2c4f7e4705fab40f52ed98406b88e38a357fa4d47b5a1003599516"
     },
     {
       "id": "1.93-1220TEST",
