@@ -1,8 +1,28 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-21T12:41:36.896Z",
+  "updatedAt": "2026-12-21T12:50:28.362Z",
   "patches": [
+    {
+      "id": "1.93-1221TEST",
+      "title": "1.93 1221TEST",
+      "summary": "基于 V1.93 叠加 1220TEST 与 12/21 全套新稿的自用内测包（36 条：35 精修＋1 新增 4C 思维链控长条）：含文风防 4C 古风外溢/词频净网/文风校准检验、CoT 剪辑牵引/中性隔离/不停笔检验、冰酒四态余波/轻量夜色专属张力、品杯/马天尼/青柠片/整冰/正向引导及小食酒签/布丁/听酒/下一杯异质切口。",
+      "channel": "beta",
+      "targets": [
+        "1.93"
+      ],
+      "tag": "idx-20261221125028",
+      "file": "patches/1.93-1221TEST.json",
+      "date": "2026-12-21",
+      "counts": {
+        "prompts": 36,
+        "regex": 0,
+        "scripts": 0
+      },
+      "hasScripts": false,
+      "digest": "f5b5ab68045f20ce",
+      "sha256": "c47a9421fcda2b7904beaf51b0f997b3fe7b15f378014789a97ecff37077ea4c"
+    },
     {
       "id": "1.93-1220TEST",
       "title": "1.93 1220TEST",
