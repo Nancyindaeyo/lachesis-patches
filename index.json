@@ -1,27 +1,27 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-21T16:02:15.314Z",
+  "updatedAt": "2026-12-22T00:32:02.402Z",
   "patches": [
     {
       "id": "1.93-1221TEST",
       "title": "1.93 1221TEST",
-      "summary": "基于 V1.93 叠加 1220TEST、12/21 全套新稿与 Clarified 精选提纯回流的内测包（78 条：68 精修＋10 新增，常态渲染 -1,262 字）：补零粉红大象防「极/发+adj」构式约束；精选回流 24 条提纯并齐平酒标同系列 7 条性向；全面清理菜单黑话与说明书腔；头尾测试位换装 Clarified 稳妥保厚版；新增 5 条默认关可选项（含 4N 专调 🕯️亲昵·char主动亲密、🎬慢镜、🔒硬隔离、头尾极简瘦身破限）。",
+      "summary": "基于 V1.93 叠加 1220TEST、12/21 全套新稿、Clarified 精选提纯回流与 FB-011 电子老妈子三点封口的内测包（79 条：69 精修＋10 新增）：燕麦拆穿衣气候作息诱因并导关心落具体实事骨相、品杯第 4 避补封脱人设起居叮嘱、马天尼杯眼前小事收紧为眼前实务；含零粉红大象防「极/发+adj」、24 条提纯＋酒标 7 条齐平、去菜单黑话、头尾测试位稳妥保厚版与 5 条默认关可选项（含 4N 专调 🕯️亲昵·char主动亲密）。",
       "channel": "beta",
       "targets": [
         "1.93"
       ],
-      "tag": "idx-20261221160215",
+      "tag": "idx-20261222003202",
       "file": "patches/1.93-1221TEST.json",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "counts": {
-        "prompts": 78,
+        "prompts": 79,
         "regex": 0,
         "scripts": 0
       },
       "hasScripts": false,
-      "digest": "03e3a9ed581089e7",
-      "sha256": "493d156c1d0d50df11eb1f6aff60e261c0eeb5233551e279ccfb3f24d24a96be"
+      "digest": "7ad563bcb54ced28",
+      "sha256": "a1b42612b0c69526691636be6806a7c8b32040e9850383be40eb30848523faa1"
     },
     {
       "id": "1.93-1220TEST",
