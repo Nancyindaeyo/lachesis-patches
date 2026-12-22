@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-22T15:05:11.781Z",
+  "updatedAt": "2026-12-22T15:18:33.073Z",
   "patches": [
     {
       "id": "1.94TEST",
@@ -73,9 +73,9 @@
         "1.92",
         "1.93"
       ],
-      "tag": "idx-20261221124135",
+      "tag": "idx-20261222151833",
       "file": "patches/1.93.json",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "counts": {
         "moves": 1,
         "prompts": 68,
@@ -83,8 +83,8 @@
         "scripts": 4
       },
       "hasScripts": true,
-      "digest": "a821e46ec2de7468",
-      "sha256": "0aab049ca1526f5fb0e6860363a5896f16aa396dfbc605bdd2910beda91308c2"
+      "digest": "37db0051820e3099",
+      "sha256": "54e6200bfde84e31daa479a59584b8042e7982ce49fe64b7d1e45605e066e949"
     },
     {
       "id": "1.93-a-styles",
@@ -132,23 +132,23 @@
     {
       "id": "1.93-c-assets",
       "title": "V1.93 · C包：正则与 4 核心脚本",
-      "summary": "含 5 条内置正则与悬浮球、双语对白 1.5.5、出杯 1.8.8、一键新旧缝合 4 个核心脚本。",
+      "summary": "含 5 条内置正则与悬浮球、双语对白 1.5.5、出杯 1.8.9、一键新旧缝合 4 个核心脚本。",
       "channel": "stable",
       "targets": [
         "1.92",
         "1.93"
       ],
-      "tag": "idx-20261221124135",
+      "tag": "idx-20261222151833",
       "file": "patches/1.93-c-assets.json",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "counts": {
         "prompts": 0,
         "regex": 5,
         "scripts": 4
       },
       "hasScripts": true,
-      "digest": "b99b3b46185a8aba",
-      "sha256": "6092b063e4aba9789ccc3f2dc0588020aaf0bf3bfb26b1adbfe1bab85623df7a"
+      "digest": "fa784f391270eb73",
+      "sha256": "23066afd77ebcd1d6153626e54732aa85a24c00fe9edb4ebb1ba722fe6e45ae9"
     }
   ],
   "addons": [
