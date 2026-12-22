@@ -1,8 +1,29 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-22T00:32:02.402Z",
+  "updatedAt": "2026-12-22T15:05:11.781Z",
   "patches": [
+    {
+      "id": "1.94TEST",
+      "title": "V1.94 内测包 (1.94TEST)",
+      "summary": "以 V1.93 为基线的 V1.94 内测全量包（兼容 V1.93 与 1.93-1221TEST 零冲突升级）：① 4N 情感松绑与默认轻底盘（默认攻略切平实、跌宕/梅洛重构、金酒/苦艾/盐/推进无损一拆二，新增🔥热红酒、🧊苦艾冰、♟️控速与🍊金桔/🍑白桃/🥛奶酒 3 滴轻情绪项）；② 柏宝箱 27 分区纠偏＋注意力重排（心理/凝视/对话/特攻/攻略难度/尾韵迁至香气后）；③ 听·现状场景cot融合平底杯与日期减法＋主轴交棒尝酒；④ 香气·起 v2.0.2（FB-012）、句法净化/大冰/量冰/薄冰（青果P1＋FB-013）、听酒防编造歌手、全库去元规则复读与亦/皆、清退 6 条冗余；⑤ 同步升级悬浮球（温控配方＋短RP配方＋V1.94新项）。",
+      "channel": "beta",
+      "targets": [
+        "1.93"
+      ],
+      "tag": "idx-20261222150511",
+      "file": "patches/1.94TEST.json",
+      "date": "2026-12-22",
+      "counts": {
+        "moves": 1,
+        "prompts": 152,
+        "regex": 0,
+        "scripts": 1
+      },
+      "hasScripts": true,
+      "digest": "8cf0806c08664590",
+      "sha256": "80d240bedab84f83293758ad612faf93bd701968353ca1447119277d13b90ac3"
+    },
     {
       "id": "1.93-1221TEST",
       "title": "1.93 1221TEST",
@@ -160,15 +181,15 @@
       "name": "拉刻西斯-滤味工坊",
       "label": "滤味工坊",
       "summary": "免正则去八股、语域净化、单处精准撤回、跨楼复读防线与 AI 润色诊改台。",
-      "version": "2.4.18",
+      "version": "2.4.19",
       "channel": "stable",
-      "tag": "idx-20261221124135",
+      "tag": "idx-20261222150511",
       "file": "addons/flavor.json",
-      "sizeKB": 502.6,
-      "date": "2026-12-21",
-      "toHash": "11e6090c83998a78",
-      "digest": "97b011104b18d236",
-      "sha256": "7ed818869657e7a763dad33f847eb50a0c8d537230fe6b0fdcdfdb0208e86210"
+      "sizeKB": 523.3,
+      "date": "2026-12-22",
+      "toHash": "f5978736da9b101c",
+      "digest": "745ec9cf1f6b465f",
+      "sha256": "f6243209b250324ef8bb70e0df4590c7bb68b4b3c1d32506b6e37ee7cb138117"
     },
     {
       "key": "barcot",
