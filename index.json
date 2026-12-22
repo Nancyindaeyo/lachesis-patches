@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-22T15:18:33.073Z",
+  "updatedAt": "2026-12-22T15:27:48.457Z",
   "patches": [
     {
       "id": "1.94TEST",
@@ -67,24 +67,24 @@
     {
       "id": "1.93",
       "title": "V1.93 整合大包",
-      "summary": "含香气整组位置调整、34 款文风与文风 CoT、核心条目、内置正则与 4 个核心脚本（已含下方 A+B+C，选此包无需再打分包）。",
+      "summary": "含香气整组位置调整、34 款文风与文风 CoT、核心条目、内置正则与 5 个核心脚本（已含下方 A+B+C，选此包无需再打分包）。",
       "channel": "stable",
       "targets": [
         "1.92",
         "1.93"
       ],
-      "tag": "idx-20261222151833",
+      "tag": "idx-20261222152748",
       "file": "patches/1.93.json",
       "date": "2026-12-22",
       "counts": {
         "moves": 1,
         "prompts": 68,
         "regex": 5,
-        "scripts": 4
+        "scripts": 5
       },
       "hasScripts": true,
-      "digest": "37db0051820e3099",
-      "sha256": "54e6200bfde84e31daa479a59584b8042e7982ce49fe64b7d1e45605e066e949"
+      "digest": "9cade052d7b0582c",
+      "sha256": "e73b942c5003830bf967f014cedecd2f53ee95017d9cb977fab11b5ab54f6c8d"
     },
     {
       "id": "1.93-a-styles",
@@ -131,24 +131,24 @@
     },
     {
       "id": "1.93-c-assets",
-      "title": "V1.93 · C包：正则与 4 核心脚本",
-      "summary": "含 5 条内置正则与悬浮球、双语对白 1.5.5、出杯 1.8.9、一键新旧缝合 4 个核心脚本。",
+      "title": "V1.93 · C包：正则与 5 核心脚本",
+      "summary": "含 5 条内置正则与悬浮球、双语对白 1.5.5、出杯 1.8.9、播放器多源容灾版、一键新旧缝合 5 个核心脚本。",
       "channel": "stable",
       "targets": [
         "1.92",
         "1.93"
       ],
-      "tag": "idx-20261222151833",
+      "tag": "idx-20261222152748",
       "file": "patches/1.93-c-assets.json",
       "date": "2026-12-22",
       "counts": {
         "prompts": 0,
         "regex": 5,
-        "scripts": 4
+        "scripts": 5
       },
       "hasScripts": true,
-      "digest": "fa784f391270eb73",
-      "sha256": "23066afd77ebcd1d6153626e54732aa85a24c00fe9edb4ebb1ba722fe6e45ae9"
+      "digest": "c7961eba4365f0d6",
+      "sha256": "416565d4efabfa82ac611bdfce925a0ac98a8484011d73b9750806e19724204a"
     }
   ],
   "addons": [
