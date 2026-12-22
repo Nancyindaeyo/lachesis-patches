@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-22T15:27:48.457Z",
+  "updatedAt": "2026-12-22T15:36:41.513Z",
   "patches": [
     {
       "id": "1.94TEST",
@@ -73,7 +73,7 @@
         "1.92",
         "1.93"
       ],
-      "tag": "idx-20261222152748",
+      "tag": "idx-20261222153641",
       "file": "patches/1.93.json",
       "date": "2026-12-22",
       "counts": {
@@ -83,8 +83,8 @@
         "scripts": 5
       },
       "hasScripts": true,
-      "digest": "9cade052d7b0582c",
-      "sha256": "e73b942c5003830bf967f014cedecd2f53ee95017d9cb977fab11b5ab54f6c8d"
+      "digest": "115eb39f65570b35",
+      "sha256": "80ab1e47772ea716ae58f2611d3ddc60aef6cd201ab039661b2247959a5c75b0"
     },
     {
       "id": "1.93-a-styles",
@@ -138,7 +138,7 @@
         "1.92",
         "1.93"
       ],
-      "tag": "idx-20261222152748",
+      "tag": "idx-20261222153641",
       "file": "patches/1.93-c-assets.json",
       "date": "2026-12-22",
       "counts": {
@@ -147,8 +147,8 @@
         "scripts": 5
       },
       "hasScripts": true,
-      "digest": "c7961eba4365f0d6",
-      "sha256": "416565d4efabfa82ac611bdfce925a0ac98a8484011d73b9750806e19724204a"
+      "digest": "68999fa7126afb7f",
+      "sha256": "352b82e79254b639fb77b4e8d26b84dd2375f7f9b3ca7f1e4428d129cd2f5937"
     }
   ],
   "addons": [
