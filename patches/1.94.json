@@ -1283,8 +1283,7 @@
         "type": "relative"
       },
       "extra": {
-        "分区": "基酒",
-        "原标识": "64"
+        "分区": "基酒"
       },
       "groupName": "基酒·题材补丁",
       "afterId": "6cab5e8a-e531-4f88-8843-8985b92fbd0d",
@@ -1303,8 +1302,7 @@
         "type": "relative"
       },
       "extra": {
-        "分区": "基酒",
-        "原标识": "64"
+        "分区": "基酒"
       },
       "groupName": "基酒·题材补丁",
       "afterId": "6cab5e8a-e531-4f88-8843-8985b92fbd0d",
@@ -1323,8 +1321,7 @@
         "type": "relative"
       },
       "extra": {
-        "分区": "基酒",
-        "原标识": "64"
+        "分区": "基酒"
       },
       "groupName": "基酒·题材补丁",
       "afterId": "6cab5e8a-e531-4f88-8843-8985b92fbd0d",
@@ -5186,6 +5183,6 @@
       "preserveData": true
     }
   ],
-  "digest": "725fadbe5cae75d6",
+  "digest": "55eb153aafd526a0",
   "movesDigest": "d0dee57306496067"
 }
