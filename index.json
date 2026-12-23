@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-23T16:52:28.598Z",
+  "updatedAt": "2026-12-23T17:34:32.002Z",
   "patches": [
     {
       "id": "1.94",
@@ -11,7 +11,7 @@
       "targets": [
         "1.93"
       ],
-      "tag": "idx-20261223165228",
+      "tag": "idx-20261223173431",
       "file": "patches/1.94.json",
       "date": "2026-12-23",
       "counts": {
@@ -21,8 +21,8 @@
         "scripts": 4
       },
       "hasScripts": true,
-      "digest": "55eb153aafd526a0",
-      "sha256": "136a1c7ecf3e694953afbf76bdf32c35279a923a1aa07cadcb5a5b2954044a37"
+      "digest": "755d08c6e1ffb506",
+      "sha256": "e4b2abe9c19be350ee80d09e7d83e8390ad9c6abb8faf5017682582e2d13f6a3"
     },
     {
       "id": "1.93",
