@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-25T16:37:15.401Z",
+  "updatedAt": "2026-12-25T16:51:12.469Z",
   "patches": [
     {
       "id": "1.94",
@@ -160,15 +160,18 @@
       "name": "拉刻西斯-吧台夜话",
       "label": "吧台夜话",
       "summary": "驻店懂戏酒保副窗：多窗并发、贴膜剖析、直调大总结、缝预设与人设世界书改稿。",
-      "version": "1.2.5",
+      "version": "1.2.6",
       "channel": "stable",
-      "tag": "idx-20261225162556",
+      "tag": "idx-20261225165112",
       "file": "addons/bartender.json",
-      "sizeKB": 188.6,
+      "sizeKB": 192.4,
       "date": "2026-12-25",
-      "toHash": "fa44927be078b7d5",
-      "digest": "7077a96801065b92",
-      "sha256": "0ae5238c31034f41ab912925859d7b20d4f16ec82b090fdace463cc8dccca103"
+      "toHash": "d1b60b5519bcc4d3",
+      "digest": "d54f00bb0eb936d9",
+      "sha256": "9f6bec8a4d0fc723b82f0a47effadaac20148a77b67329d6226284b1f59028fa",
+      "fromHashes": [
+        "fa44927be078b7d5"
+      ]
     },
     {
       "key": "barcot",
