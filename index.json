@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-25T17:26:36.440Z",
+  "updatedAt": "2026-12-26T07:24:03.492Z",
   "patches": [
     {
       "id": "1.94",
@@ -141,15 +141,18 @@
       "name": "拉刻西斯-滤味工坊",
       "label": "滤味工坊",
       "summary": "免正则去八股、语域净化、单处精准撤回、跨楼复读防线与 AI 润色诊改台。",
-      "version": "2.4.21",
+      "version": "2.4.22",
       "channel": "stable",
-      "tag": "idx-20261223164113",
+      "tag": "idx-20261226072403",
       "file": "addons/flavor.json",
-      "sizeKB": 549.3,
-      "date": "2026-12-23",
-      "toHash": "b50dbf1350454535",
-      "digest": "88dada5f4e2e1525",
-      "sha256": "f89fab474481a37d9e59a77fa02a4232943f60c49ba38ddc94df9a6a566cdeb2"
+      "sizeKB": 549.9,
+      "date": "2026-12-26",
+      "toHash": "511ad36baf241763",
+      "digest": "d97e1163627c8245",
+      "sha256": "c28f2f7a0b0d67ce950d6065fb05f9d481b16c28b3702f0c700079f2d78eeaa6",
+      "fromHashes": [
+        "b50dbf1350454535"
+      ]
     },
     {
       "key": "bartender",
@@ -225,15 +228,18 @@
       "name": "拉刻西斯-段评美化",
       "label": "正文段评",
       "summary": "正文段评美化与频道规则管理，与「🔖弹幕·正文段评」同开同关。",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "channel": "stable",
-      "tag": "idx-20261217152225",
+      "tag": "idx-20261226072403",
       "file": "addons/danmaku.json",
-      "sizeKB": 39.7,
-      "date": "2026-12-17",
-      "toHash": "574890be2d1f94fe",
-      "digest": "a305ef173ea9296d",
-      "sha256": "e01776596df96726b3c743bd327e4c0b78c23a300a516a1410ff661f074167e7"
+      "sizeKB": 42.3,
+      "date": "2026-12-26",
+      "toHash": "02c889e30902dfcf",
+      "digest": "7c681c82a20c2206",
+      "sha256": "96026de23e516c7e32f89c493bfcc1119b9b165e8a831ae429b0cde5522e35ea",
+      "fromHashes": [
+        "574890be2d1f94fe"
+      ]
     },
     {
       "key": "inject",
