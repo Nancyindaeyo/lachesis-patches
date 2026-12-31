@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-31T10:19:57.259Z",
+  "updatedAt": "2026-12-31T10:34:37.705Z",
   "patches": [
     {
       "id": "1.95-1231",
@@ -201,16 +201,17 @@
       "name": "拉刻西斯-滤味工坊",
       "label": "滤味工坊",
       "summary": "免正则去八股、语域净化、自定义禁词与局部*骨架向导、实时试跑沙盒、跨楼复读防线与 AI 润色诊改台。",
-      "version": "2.5.1",
+      "version": "2.5.2",
       "channel": "stable",
-      "tag": "idx-20261231101948",
+      "tag": "idx-20261231103437",
       "file": "addons/flavor.json",
-      "sizeKB": 671.7,
+      "sizeKB": 685.1,
       "date": "2026-12-31",
-      "toHash": "08970c8b0414c09f",
-      "digest": "c62ce0fcbbbd3c7c",
-      "sha256": "1df0cbe3b3d3a125cb18e75f3b08b249f682b613a7c2585c0a1b245d0aa3679f",
+      "toHash": "01eb0b8104626e33",
+      "digest": "7489edb18da419a3",
+      "sha256": "d45bd3a7a7cbac7944b11ae3d6d4b46f4010c9899c1b88cbe62dede577b31633",
       "fromHashes": [
+        "08970c8b0414c09f",
         "1434f194f39b5490",
         "2e8b9f00f227328e",
         "4708e680f544e21a",
