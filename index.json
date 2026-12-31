@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-31T10:34:37.705Z",
+  "updatedAt": "2026-12-31T10:53:34.160Z",
   "patches": [
     {
       "id": "1.95-1231",
@@ -11,7 +11,7 @@
       "targets": [
         "1.94"
       ],
-      "tag": "idx-20261231101948",
+      "tag": "idx-20261231105334",
       "file": "patches/1.95-1231.json",
       "date": "2026-12-31",
       "counts": {
@@ -20,8 +20,8 @@
         "scripts": 3
       },
       "hasScripts": true,
-      "digest": "8f65ecd98ed50775",
-      "sha256": "eba7884816d30f4a19299ad97a93b7ec58e617bb99f81c9a59b84a2e6731e0fd"
+      "digest": "fbc4097846b9533e",
+      "sha256": "b4b9f9b0afc93af56abde98ef245e2f525c953dd32607aa5b1242c5637ab341b"
     },
     {
       "id": "1.95-1231-narrative-style",
@@ -31,7 +31,7 @@
       "targets": [
         "1.94"
       ],
-      "tag": "idx-20261231080931",
+      "tag": "idx-20261231105334",
       "file": "patches/1.95-1231-narrative-style.json",
       "date": "2026-12-31",
       "counts": {
@@ -40,8 +40,8 @@
         "scripts": 0
       },
       "hasScripts": false,
-      "digest": "619e3d29819c3ec1",
-      "sha256": "0c923d3d2dbb0f0b110a93e7d5877fcee8c05a01cbedad2ac4390d96639b8536"
+      "digest": "eb47a19edb36cb86",
+      "sha256": "2801a60be73239eb3973957ff98e57ffb833d0113e4cf06440d8be3ce356c2f2"
     },
     {
       "id": "1.95-1231-nsfw",
@@ -201,16 +201,17 @@
       "name": "拉刻西斯-滤味工坊",
       "label": "滤味工坊",
       "summary": "免正则去八股、语域净化、自定义禁词与局部*骨架向导、实时试跑沙盒、跨楼复读防线与 AI 润色诊改台。",
-      "version": "2.5.2",
+      "version": "2.5.3",
       "channel": "stable",
-      "tag": "idx-20261231103437",
+      "tag": "idx-20261231105334",
       "file": "addons/flavor.json",
-      "sizeKB": 685.1,
+      "sizeKB": 689.2,
       "date": "2026-12-31",
-      "toHash": "01eb0b8104626e33",
-      "digest": "7489edb18da419a3",
-      "sha256": "d45bd3a7a7cbac7944b11ae3d6d4b46f4010c9899c1b88cbe62dede577b31633",
+      "toHash": "9750c673e6c5ed5b",
+      "digest": "3be9c9a9016d2059",
+      "sha256": "f674642c365a3ee1fabb8279f79b3b194b48712593f9bafb96433912741d6891",
       "fromHashes": [
+        "01eb0b8104626e33",
         "08970c8b0414c09f",
         "1434f194f39b5490",
         "2e8b9f00f227328e",
