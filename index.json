@@ -1,7 +1,7 @@
 {
   "schema": "lachesis.patch-index/1",
   "repo": "Nancyindaeyo/lachesis-patches",
-  "updatedAt": "2026-12-31T18:08:01.632Z",
+  "updatedAt": "2027-01-01T04:56:31.093Z",
   "patches": [
     {
       "id": "1.95-0101",
@@ -205,13 +205,13 @@
       "summary": "免正则去八股、语域净化、自定义禁词与局部*骨架向导、实时试跑沙盒、跨楼复读防线与 AI 润色诊改台。",
       "version": "2.5.5",
       "channel": "stable",
-      "tag": "idx-20270101021000",
+      "tag": "idx-20270101125800",
       "file": "addons/flavor.json",
-      "sizeKB": 716.7,
-      "date": "2026-12-31",
-      "toHash": "ee474b2b32917ff5",
-      "digest": "815b926313b027b3",
-      "sha256": "8c7cb864e663bf41ae5f063fa022454a79f68b24fbe088251ea9c9b1896dafdc",
+      "sizeKB": 721.9,
+      "date": "2027-01-01",
+      "toHash": "336a41e96109da11",
+      "digest": "6f5f8098d2459e26",
+      "sha256": "8a8b4c7d4236ae2ceb9012870a16f86dc786d765aef4f9ad2277aabf33f01563",
       "fromHashes": [
         "01eb0b8104626e33",
         "08970c8b0414c09f",
@@ -226,6 +226,7 @@
         "b50dbf1350454535",
         "b6c779090c94e22b",
         "ed0b2aa642a6c10e",
+        "ee474b2b32917ff5",
         "f7694babeeb1ecb9"
       ]
     },
